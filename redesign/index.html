@@ -3,174 +3,250 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>edXponential Redesign</title>
-<meta name="description" content="edXponential is one workspace for school leaders: coaching cycles, operations, school-founding tools and an AI chief of staff named Eddy, built by former educators.">
+<title>EdXponential</title>
+<meta name="description" content="EdXponential is one login for running and building schools: coaching, operations, school founding, hiring, curriculum, data, vetted advisors and Eddy, an AI chief of staff. 7-day free trial.">
+<meta property="og:title" content="EdXponential: twenty tabs, one X">
+<meta property="og:description" content="The operating system for school leaders. Coaching, operations, founding tools, hiring and Eddy, your AI chief of staff. Try it free for 7 days.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion, but for serious people: confident, plain, nothing inflated
-   IDEA a lesson plan marked up in cobalt pen and yellow highlighter, the leader's desk
-   PICTURE the real product: a principal's week in edXponential, reshaping by role
-   COLOUR cobalt field, white paper, ink, highlighter yellow for the one thing that matters
-   TYPE Schibsted Grotesk 800 + Inter
-   LAYOUT title across a cobalt band, product mock-up full width beneath it; phone stacks title, mock-up, CTA */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b0f24);--ink:light-dark(#0d1330,#eef0fb);--soft:light-dark(#4a5175,#a9aed0);--line:light-dark(#dfe2f0,#262c52);--paper:light-dark(#f5f6fc,#121838);--cob:#1f3fd6;--cobd:light-dark(#1f3fd6,#13258c);--hi:#ffe14d;--hiink:#1b1600;--ok:light-dark(#0f7a4a,#5fd39a)}
+/* VOICE confident and witty, never inflated; every claim is something the visitor can check or try
+   IDEA the X is where every part of running a school crosses; twenty browser tabs fold into one
+   PICTURE a browser window whose tab chaos collapses into one EdXponential tab, then the live product, by role
+   COLOUR brand black, white, EdXponential orange for the X and the one action; light grey for working panels
+   TYPE Outfit 800 for display, Inter for text
+   LAYOUT title across the black hero, product window full width beneath; calculator with sticky result; phone stacks with a sticky trial bar */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c0c0d);--ink:light-dark(#0b0b0c,#f4f4f5);--soft:light-dark(#55565c,#a3a4ab);--line:light-dark(#e4e4e7,#26262a);--panel:light-dark(#f4f4f5,#151517);--or:#ff5a1f;--ord:light-dark(#d9430c,#ff7a45);--blk:#0b0b0c;--ok:light-dark(#0f7a4a,#5fd39a)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Schibsted Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
-h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,52px);font-weight:800}
 h3{font-size:20px;font-weight:700}
 p{margin:0}
 a{color:inherit}
-img{max-width:100%}
-.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.mark{background:linear-gradient(transparent 55%,var(--hi) 55%);color:inherit;padding:0 .1em}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
-.btn.hi{background:var(--hi);color:var(--hiink)}
-.btn.hi:hover{background:#fff07a}
-.btn.ghost{border-color:currentColor;background:transparent;color:inherit}
-.btn:focus-visible,button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--soft);max-width:38em;margin-top:16px}
+.x{color:var(--or);font-style:normal}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 24px;border-radius:12px;font:600 16px Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .12s,background .12s}
+.btn:active{transform:translateY(1px)}
+.btn.or{background:var(--or);color:#140600}
+.btn.or:hover{background:#ff7340}
+.btn.line{border-color:currentColor;background:transparent;color:inherit}
+.btn.dark{background:var(--ink);color:var(--bg)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.logo{font:800 23px Outfit,sans-serif;letter-spacing:-.03em;text-decoration:none;display:inline-flex;align-items:baseline;white-space:nowrap}
+.logo i{font-style:normal;color:var(--or);font-size:1.3em;line-height:.7;display:inline-block;transform:skewX(-8deg);margin:0 .02em}
 /* nav */
-.nav{position:sticky;top:0;z-index:10;background:var(--cobd);color:#fff;padding:10px max(5vw,16px)}
-.nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.logo{font:800 22px "Schibsted Grotesk",sans-serif;letter-spacing:-.02em;text-decoration:none}
-.logo b{color:var(--hi)}
-.links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto;align-items:center}
-.links a{text-decoration:none;opacity:.9;font-weight:500;padding:10px 0}
-.links a:hover{opacity:1;text-decoration:underline}
-.links .btn{min-height:40px;padding:0 16px}
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,11,12,.92);backdrop-filter:blur(10px);color:#fff;padding:10px max(5vw,16px);border-bottom:1px solid #222}
+.nav .wrap{display:flex;align-items:center;gap:22px}
+.links{display:flex;gap:22px;align-items:center;margin-left:auto}
+.links a{text-decoration:none;color:#d6d6da;font-weight:500;padding:10px 0;font-size:15px}
+.links a:hover{color:#fff}
+.links .btn{min-height:42px;padding:0 18px;color:#140600}
 /* hero */
-.hero{background:var(--cobd);color:#fff;padding-bottom:0}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
-.hero h1{font-size:clamp(40px,6vw,72px);font-weight:800}
-.hero h1 .mark{color:#fff;background:none;text-decoration:underline var(--hi);text-decoration-thickness:.12em;text-underline-offset:.12em;text-decoration-skip-ink:none}
-.lede{font-size:18px;max-width:34em;color:#e3e8ff}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.fine{font-size:14px;color:#c9d2ff;margin-top:12px}
-.roles{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 14px}
-.roles span{font-size:14px;color:#c9d2ff;align-self:center;margin-right:4px}
-.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);background:transparent;color:#fff;font:500 15px Inter,sans-serif;cursor:pointer}
-.chip[aria-pressed=true]{background:#fff;color:var(--cob);border-color:#fff;font-weight:600}
-/* product mock-up */
-.app{background:var(--bg);color:var(--ink);border-radius:16px 16px 0 0;box-shadow:0 -1px 0 rgba(255,255,255,.2);display:grid;grid-template-columns:200px minmax(0,1fr) 300px;min-height:440px;overflow:hidden;border:1px solid var(--line);border-bottom:0}
-.side{background:var(--paper);padding:18px 14px;border-right:1px solid var(--line);font-size:14px}
-.side .me{display:flex;gap:10px;align-items:center;margin-bottom:18px}
-.av{width:34px;height:34px;border-radius:50%;background:var(--cob);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px;flex:none}
+.hero{background:var(--blk);color:#fff;padding-bottom:0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:100%;width:160vw;height:120vw;transform:translate(-50%,-38%);border-radius:50%;background:radial-gradient(closest-side,rgba(255,90,31,.38),rgba(255,90,31,.08) 60%,transparent 72%);pointer-events:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end;position:relative}
+.hero h1{font-size:clamp(46px,7.4vw,96px);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.hero .lead{color:#c9c9cf;margin-top:0}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.fine{font-size:14px;color:#a3a4ab;margin-top:12px}
+.fine b{color:#fff;font-weight:600}
+/* product window */
+.stage{position:relative;margin-top:clamp(28px,4vw,48px)}
+.roles{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.roles span{font-size:14px;color:#a3a4ab;margin-right:4px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #3a3a40;background:transparent;color:#e7e7ea;font:500 15px Inter,sans-serif;cursor:pointer}
+.chip:hover{border-color:#77777f}
+.chip[aria-pressed=true]{background:#fff;color:#0b0b0c;border-color:#fff;font-weight:600}
+.replay{margin-left:auto;background:none;border:0;color:#a3a4ab;font:500 14px Inter,sans-serif;cursor:pointer;min-height:44px;text-decoration:underline}
+.win{background:var(--bg);color:var(--ink);border-radius:14px 14px 0 0;border:1px solid #2a2a2e;border-bottom:0;overflow:hidden;position:relative;box-shadow:0 -20px 60px rgba(255,90,31,.12)}
+.bar{display:flex;align-items:flex-end;gap:0;background:light-dark(#e9e9ec,#1c1c1f);padding:8px 10px 0;overflow:hidden;height:44px}
+.dots{display:flex;gap:6px;padding:0 10px 12px 2px;flex:none}
+.dots i{width:11px;height:11px;border-radius:50%;background:#c9c9cf}
+.tabs{display:flex;flex:1;overflow:hidden}
+.tab{flex:0 1 150px;max-width:150px;height:34px;padding:0 10px;display:flex;align-items:center;gap:6px;font-size:13px;color:var(--soft);border-right:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:max-width .35s ease,padding .35s,opacity .3s}
+.tab::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--c,#999);flex:none}
+.tab.edx{background:var(--bg);color:var(--ink);font-weight:600;border-radius:9px 9px 0 0;max-width:0;padding:0;opacity:0;border:0}
+.tab.edx::before{background:var(--or);border-radius:50%}
+.done .tab{max-width:0;padding:0;opacity:0;border:0}
+.done .tab.edx{max-width:220px;flex-basis:220px;padding:0 14px;opacity:1}
+.url{display:flex;gap:10px;align-items:center;padding:8px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--soft)}
+.url span{background:var(--panel);border-radius:8px;padding:5px 12px;flex:1;max-width:520px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.app{display:grid;grid-template-columns:190px minmax(0,1fr) 300px;min-height:420px;position:relative}
+.side{background:var(--panel);padding:18px 12px;border-right:1px solid var(--line);font-size:14px}
+.me{display:flex;gap:10px;align-items:center;margin-bottom:16px}
+.av{width:34px;height:34px;border-radius:50%;background:var(--blk);color:#fff;display:grid;place-items:center;font-weight:700;font-size:13px;flex:none}
 .side ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .side li{padding:8px 10px;border-radius:8px;color:var(--soft)}
-.side li.on{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:inset 3px 0 0 var(--cob)}
-.main{padding:20px 22px;display:grid;gap:16px;align-content:start}
-.main .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
-.main .top h3{font-size:22px}
+.side li.on{background:var(--bg);color:var(--ink);font-weight:600;box-shadow:inset 3px 0 0 var(--or)}
+.main{padding:20px 22px;display:grid;gap:14px;align-content:start;transition:opacity .2s}
+.mtop{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:baseline}
+.mtop h3{font-size:22px}
 .muted{color:var(--soft);font-size:14px}
 .kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .kpi{border:1px solid var(--line);border-radius:10px;padding:12px}
-.kpi b{display:block;font:800 26px "Schibsted Grotesk",sans-serif;white-space:nowrap}
-.kpi small{color:var(--soft);font-size:13px}
+.kpi b{display:block;font:800 26px Outfit,sans-serif;white-space:nowrap}
+.kpi small{color:var(--soft);font-size:13px;display:block;line-height:1.35}
 .tasks{border:1px solid var(--line);border-radius:10px}
 .task{display:flex;gap:12px;align-items:center;padding:10px 12px;border-top:1px solid var(--line);font-size:15px}
 .task:first-child{border-top:0}
-.task time{font-variant-numeric:tabular-nums;color:var(--soft);width:4.2em;flex:none;font-size:14px}
+.task time{font-variant-numeric:tabular-nums;color:var(--soft);width:3.6em;flex:none;font-size:14px}
 .task .tag{margin-left:auto;font-size:13px;color:var(--soft);white-space:nowrap}
-.eddy{background:var(--paper);border-left:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:12px}
+.task .tag.ai{color:var(--ord);font-weight:600}
+.eddy{background:var(--panel);border-left:1px solid var(--line);padding:18px;display:flex;flex-direction:column;gap:12px}
 .eddy header{display:flex;gap:10px;align-items:center}
-.eddy .av{background:var(--hi);color:var(--hiink)}
+.eddy .av{background:var(--or);color:#140600}
+.log{display:grid;gap:10px}
 .bub{background:var(--bg);border:1px solid var(--line);border-radius:12px 12px 12px 4px;padding:10px 12px;font-size:14px}
-.bub.you{background:var(--cob);color:#fff;border-color:var(--cob);border-radius:12px 12px 4px 12px;align-self:flex-end;max-width:90%}
+.bub.you{background:var(--blk);color:#fff;border-color:var(--blk);border-radius:12px 12px 4px 12px;justify-self:end;max-width:90%}
+:root[data-theme=dark] .bub.you{background:#2a2a2e}
 .sugg{display:grid;gap:6px;margin-top:auto}
 .sugg button{text-align:left;min-height:44px;padding:8px 12px;border-radius:10px;border:1px dashed var(--soft);background:transparent;color:var(--ink);font:14px Inter,sans-serif;cursor:pointer}
-.sugg button:hover{border-style:solid;border-color:var(--cob)}
-.sample{font-size:13px;color:#c9d2ff;padding:10px 0 0;text-align:right}
-/* sections */
-.pain{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
-.pain p.big{font-size:19px;margin-top:16px;color:var(--soft)}
-.before{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;font-size:15px}
-.row .was{color:var(--soft);text-decoration:line-through;text-decoration-color:#e4002b}
-.row .arrow{color:var(--cob);font-weight:700}
-.row .now{font-weight:600}
-.row.h{font-size:13px;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:6px}
-.row.h span{text-decoration:none}
-.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:3px solid var(--ink);margin-top:32px}
-.pil{padding:22px 20px 26px 0;border-right:1px solid var(--line);padding-left:20px}
-.pil:first-child{padding-left:0}
-.pil:last-child{border-right:0}
-.pil .verb{font:800 15px "Schibsted Grotesk",sans-serif;color:var(--cob);margin-bottom:6px}
-:root[data-theme=dark] .pil .verb{color:#8fa3ff}
-.pil p{color:var(--soft);font-size:15px;margin-top:8px}
-.pil ul{margin:12px 0 0;padding-left:18px;font-size:15px}
-.pil li{margin:4px 0}
-.later{margin-top:22px;font-size:15px;color:var(--soft)}
-.paper{background:var(--paper)}
-.how{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px)}
-.steps{list-style:none;margin:0;padding:0;counter-reset:s}
-.steps li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
-.steps li::before{counter-increment:s;content:counter(s);font:800 40px/1 "Schibsted Grotesk",sans-serif;color:var(--cob)}
-:root[data-theme=dark] .steps li::before{color:#8fa3ff}
-.steps b{display:block;font-size:17px}
-.steps span{color:var(--soft);font-size:15px}
-.human{border:2px solid var(--ink);border-radius:14px;padding:22px;margin-top:22px}
-.human p{color:var(--soft);margin-top:8px}
+.sugg button:hover{border-style:solid;border-color:var(--or)}
+.chaos{position:absolute;inset:0;background:color-mix(in srgb,var(--bg) 70%,transparent);display:grid;place-content:center;gap:10px;padding:20px;transition:opacity .4s;z-index:2}
+.toast{background:var(--bg);border:1px solid var(--line);border-left:4px solid #e4002b;border-radius:10px;padding:10px 14px;font-size:14px;box-shadow:0 8px 24px rgba(0,0,0,.12);max-width:340px}
+.toast:nth-child(2){transform:translateX(40px);border-left-color:#f5a300}
+.toast:nth-child(3){transform:translateX(-30px)}
+.toast:nth-child(4){transform:translateX(24px);border-left-color:#f5a300}
+.done .chaos{opacity:0;pointer-events:none}
+.sample{font-size:13px;color:#8b8c93;padding:10px 0 12px;text-align:right;position:relative}
+/* proof strip */
+.strip{background:var(--blk);color:#fff;padding:18px max(5vw,16px);border-top:1px solid #222}
+.strip .wrap{display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:space-between;font-size:15px;color:#c9c9cf}
+.strip b{color:#fff}
+/* tab tax */
+.taxg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);margin-top:32px;align-items:start}
+.setup{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.setup label{font-size:14px;font-weight:600;display:grid;gap:4px}
+select,input{font:16px Inter,sans-serif;min-height:48px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
+.rows{border-top:2px solid var(--ink)}
+.trow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.trow input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--or);margin:0}
+.trow label{font-size:16px;cursor:pointer}
+.trow small{display:block;color:var(--soft);font-size:13px}
+.step{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:10px;overflow:hidden}
+.step button{width:40px;height:44px;border:0;background:var(--panel);color:var(--ink);font:600 18px Inter,sans-serif;cursor:pointer}
+.step output{width:4.4em;text-align:center;font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+.trow.off label,.trow.off .step{opacity:.4}
+.share{margin-top:18px}
+.share label{font-weight:600;font-size:15px;display:flex;justify-content:space-between;gap:10px}
+input[type=range]{width:100%;accent-color:var(--or);min-height:44px;border:0;padding:0;background:transparent}
+.res{position:sticky;top:90px;background:var(--blk);color:#fff;border-radius:18px;padding:clamp(20px,3vw,32px);display:grid;gap:16px}
+.res .big{font:800 clamp(56px,7vw,88px)/1 Outfit,sans-serif;color:var(--or);letter-spacing:-.03em;white-space:nowrap}
+.res .big small{font-size:.32em;color:#fff;letter-spacing:0;font-weight:600}
+.res dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0}
+.res dt{font-size:13px;color:#a3a4ab}
+.res dd{margin:2px 0 0;font:700 24px Outfit,sans-serif;white-space:nowrap}
+.rec{border-top:1px solid #2a2a2e;padding-top:16px}
+.rec p{color:#c9c9cf;font-size:15px}
+.rec h3{margin:4px 0 6px}
+.res .btn{width:100%}
+.res .note{font-size:13px;color:#8b8c93}
+/* capabilities */
+.paper{background:var(--panel)}
+.filt{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 8px;align-items:center}
+.filt .chip{border-color:var(--line);color:var(--ink)}
+.filt .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.count{font-size:15px;color:var(--soft);margin-left:auto}
+.jobs{display:grid;gap:0;margin-top:18px}
+.job{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:22px 0;border-top:2px solid var(--ink)}
+.job>div:first-child h3{font-size:30px;font-weight:800}
+.job>div:first-child p{color:var(--soft);font-size:15px;margin-top:6px}
+.mods{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.mod{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px;transition:opacity .2s,border-color .2s}
+.mod b{display:block;font-size:16px}
+.mod em{font-style:normal;font-size:13px;color:var(--soft)}
+.mod p{font-size:14px;color:var(--soft);margin-top:6px}
+.mod.dim{opacity:.28}
+.mod.hit{border-color:var(--or)}
+/* eddy rule */
+.rule{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:2px solid var(--ink);border-radius:16px;overflow:hidden}
+.flow div{padding:20px 16px;border-right:1px solid var(--line)}
+.flow div:last-child{border-right:0;background:var(--blk);color:#fff}
+.flow b{font:800 22px Outfit,sans-serif;display:block}
+.flow span{font-size:14px;color:var(--soft)}
+.flow div:last-child span{color:#c9c9cf}
+/* coaching */
+.progs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px}
+.prog{border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
+.prog .len{font:800 36px Outfit,sans-serif;color:var(--ord);white-space:nowrap}
+.prog p{color:var(--soft);font-size:15px}
+.prog .for{font-size:14px;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.match{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.match div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:15px}
+.match b{display:block}
 /* pricing */
-.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
-.tier{border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
-.tier.pick{border:2px solid var(--cob);position:relative}
-.tier.pick::after{content:"Most leaders start here";position:absolute;top:-12px;left:18px;background:var(--hi);color:var(--hiink);font-size:13px;font-weight:600;padding:2px 10px;border-radius:6px}
-.tier .who{font-size:14px;color:var(--soft)}
-.price{font:800 38px "Schibsted Grotesk",sans-serif;white-space:nowrap}
-.price small{font:500 15px Inter,sans-serif;color:var(--soft)}
-.tier ul{margin:0;padding-left:18px;font-size:15px;flex:1}
-.tier li{margin:5px 0}
-.tier .btn{width:100%}
-.tier .btn.ghost{color:var(--ink)}
-.bill{display:inline-flex;border:1px solid var(--line);border-radius:10px;padding:3px;margin-top:18px}
-.bill button{min-height:40px;padding:0 16px;border:0;border-radius:8px;background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.bill{display:inline-flex;border:1.5px solid var(--line);border-radius:12px;padding:3px;margin-top:22px}
+.bill button{min-height:42px;padding:0 16px;border:0;border-radius:9px;background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
 .bill button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.apply{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
-.apply div{border-top:2px solid var(--ink);padding-top:12px}
-.apply p{font-size:15px;color:var(--soft);margin-top:4px}
-/* trust */
-.trust{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,72px)}
+.tiers{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:26px}
+.tier{border:1px solid var(--line);border-radius:14px;padding:20px 18px;display:flex;flex-direction:column;gap:10px;background:var(--bg);position:relative}
+.tier.pick{border:2px solid var(--or);box-shadow:0 10px 30px rgba(255,90,31,.15)}
+.badge{position:absolute;top:-12px;left:16px;background:var(--or);color:#140600;font-size:13px;font-weight:700;padding:2px 10px;border-radius:6px;white-space:nowrap}
+.tier .who{font-size:14px;color:var(--soft);min-height:2.6em;line-height:1.3}
+.price{font:800 36px Outfit,sans-serif;white-space:nowrap}
+.price small{font:500 14px Inter,sans-serif;color:var(--soft)}
+.tier ul{margin:0;padding-left:18px;font-size:14px;flex:1}
+.tier li{margin:5px 0}
+.tier .btn{width:100%;min-height:46px;padding:0 10px;font-size:15px}
+.tier .btn.line{color:var(--ink)}
+.trial{font-size:13px;color:var(--soft);text-align:center}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.more div{border-top:2px solid var(--ink);padding-top:12px}
+.more p{font-size:15px;color:var(--soft);margin-top:4px}
+.more a{font-weight:600;font-size:15px;display:inline-block;margin-top:6px;padding:8px 0}
+/* trust + faq */
+.tg{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px)}
 .tlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
 .tlist b{display:block}
 .tlist span{color:var(--soft);font-size:15px}
 .draft{font-size:13px;color:var(--soft);margin-top:18px}
-/* join */
-.join{background:var(--cobd);color:#fff}
-.jgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
-.join p{color:#e3e8ff;margin-top:14px;font-size:18px}
-form{display:grid;gap:12px;background:#fff;color:#0d1330;border-radius:14px;padding:22px}
-label{font-weight:600;font-size:15px}
-input,select{width:100%;min-height:48px;font:16px Inter,sans-serif;padding:0 12px;border:1.5px solid #b8bed8;border-radius:10px;background:#fff;color:#0d1330;margin-top:4px}
-form .btn{width:100%}
-.ok{display:none;background:#e9fbf1;color:#0f5a37;border-radius:10px;padding:12px;font-size:15px}
-footer{padding:36px max(5vw,16px);border-top:1px solid var(--line);font-size:15px}
-footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between;align-items:flex-start}
-footer nav{display:flex;gap:18px;flex-wrap:wrap}
-footer a{text-decoration:none;color:var(--soft)}
-footer a:hover{text-decoration:underline;color:var(--ink)}
-@media(max-width:1000px){.app{grid-template-columns:minmax(0,1fr) 280px}.side{display:none}.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}.pil:nth-child(2){border-right:0}.pil:nth-child(3){padding-left:0}.pil:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:760px){.hgrid,.pain,.how,.trust,.jgrid{grid-template-columns:minmax(0,1fr)}.app{grid-template-columns:minmax(0,1fr)}.eddy{border-left:0;border-top:1px solid var(--line)}.apply{grid-template-columns:minmax(0,1fr)}.links a:not(.btn){display:none}}
-@media(max-width:520px){.tiers,.pillars,.tlist{grid-template-columns:minmax(0,1fr)}.pil{padding-left:0!important;border-right:0;border-top:1px solid var(--line)}.pil:first-child{border-top:0}.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.kpi b{font-size:20px}.task .tag{display:none}.row{grid-template-columns:minmax(0,1fr);gap:2px}.row .arrow,.row.h{display:none}}
-@media(prefers-reduced-motion:no-preference){.main,.eddy .log{transition:opacity .25s}.fade{opacity:.25}}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 36px 18px 0;font:600 18px Outfit,sans-serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:28px;color:var(--ord);font-weight:500}
+details[open] summary::after{content:"−"}
+details p{padding:0 0 18px;color:var(--soft);max-width:44em}
+/* final */
+.final{background:var(--blk);color:#fff;text-align:left;position:relative;overflow:hidden}
+.final::after{content:"X";position:absolute;right:-2vw;bottom:-14vw;font:800 52vw/1 Outfit,sans-serif;color:var(--or);opacity:.14;transform:skewX(-8deg);pointer-events:none}
+.final .wrap{position:relative;z-index:1}
+.final h2{font-size:clamp(44px,7vw,92px);letter-spacing:-.035em}
+.final .lead{color:#c9c9cf}
+footer{background:var(--blk);color:#c9c9cf;padding:40px max(5vw,16px) 100px;border-top:1px solid #222;font-size:15px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+footer h4{color:#fff;margin:0 0 8px;font:600 15px Inter,sans-serif}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+footer a{text-decoration:none;display:inline-block;padding:6px 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.logo.w{color:#fff}
+/* sticky mobile CTA */
+.mcta{display:none}
+@media(max-width:1100px){.tiers{grid-template-columns:repeat(3,minmax(0,1fr))}.app{grid-template-columns:minmax(0,1fr) 280px}.side{display:none}}
+@media(max-width:860px){.links a:not(.btn){display:none}.hgrid,.taxg,.rule,.tg{grid-template-columns:minmax(0,1fr)}.res{position:static}.job{grid-template-columns:minmax(0,1fr);gap:12px}.progs,.match,.more{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.app{grid-template-columns:minmax(0,1fr)}.eddy{border-left:0;border-top:1px solid var(--line)}.replay{margin-left:0}.mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;align-items:center;justify-content:space-between;background:rgba(11,11,12,.96);color:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));border-top:1px solid #2a2a2e}.mcta span{font-size:14px;line-height:1.3}.mcta .btn{min-height:44px;padding:0 16px;flex:none}}
+@media(max-width:520px){.tiers,.tlist,.flow{grid-template-columns:minmax(0,1fr)}.flow div{border-right:0;border-bottom:1px solid var(--line)}.kpi b{font-size:20px}.task .tag{display:none}.res dl{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.toast{transform:none!important}.tab{flex-basis:90px}.fgrid{grid-template-columns:minmax(0,1fr)}.trow{gap:10px}.step button{width:34px}.step output{width:3.8em;font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tab,.chaos,.main,.mod,.btn{transition:none}}
 </style>
 </head>
 <body>
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="#top">ed<b>X</b>ponential</a>
+    <a class="logo" href="#top" aria-label="EdXponential home">Ed<i>X</i>ponential</a>
     <nav class="links" aria-label="Main">
+      <a href="#tax">Tab Tax</a>
       <a href="#platform">Platform</a>
-      <a href="#how">How it works</a>
+      <a href="#coaching">Coaching</a>
       <a href="#pricing">Pricing</a>
-      <a href="#trust">Student data</a>
-      <a href="#login">Log in</a>
-      <a class="btn hi" href="#join">Join the founding cohort</a>
+      <a href="https://edxponential.org/login">Log in</a>
+      <a class="btn or" href="#pricing">Start free trial</a>
     </nav>
   </div>
 </header>
@@ -179,225 +255,387 @@ footer a:hover{text-decoration:underline;color:var(--ink)}
 <section class="band hero">
   <div class="wrap">
     <div class="hgrid">
-      <h1>Run your school from <span class="mark">one place</span>, with an AI chief of staff.</h1>
+      <h1>Twenty tabs.<br>One <span class="x">X</span>.</h1>
       <div>
-        <p class="lede">edXponential brings coaching cycles, operations, school-founding tools and a peer community into one workspace. Eddy, the built-in assistant, drafts the busywork so you can spend the week on people.</p>
+        <p class="lead">EdXponential is the operating system for school leaders. Coaching, operations, school founding, hiring, curriculum, data and a vetted advisor network share one login, and Eddy, your AI chief of staff, drafts the busywork.</p>
         <div class="cta">
-          <a class="btn hi" href="#join">Join the founding cohort</a>
-          <a class="btn ghost" href="#platform">See what's inside</a>
+          <a class="btn or" href="#pricing">Start your 7-day free trial</a>
+          <a class="btn line" href="#tax">Calculate your Tab Tax</a>
         </div>
-        <p class="fine">Free to start. Web beta open now; iOS and Android are in development.</p>
+        <p class="fine"><b>Free plan forever.</b> Paid plans start at $29/mo. Cancel anytime.</p>
       </div>
     </div>
 
-    <div class="roles" role="group" aria-label="Preview the workspace as">
-      <span>Preview it as a</span>
-      <button class="chip" data-role="principal" aria-pressed="true">Principal</button>
-      <button class="chip" data-role="coach" aria-pressed="false">Instructional coach</button>
-      <button class="chip" data-role="founder" aria-pressed="false">School founder</button>
-      <button class="chip" data-role="supt" aria-pressed="false">Superintendent</button>
-    </div>
-
-    <div class="app" aria-live="polite">
-      <aside class="side">
-        <div class="me"><div class="av" id="av">LP</div><div><b id="who">Lena Park</b><div class="muted" id="org">Principal, K-8 charter</div></div></div>
-        <ul id="menu"></ul>
-      </aside>
-      <div class="main" id="main">
-        <div class="top"><h3 id="greet">Good morning, Lena</h3><span class="muted" id="date">Week 14</span></div>
-        <div class="kpis" id="kpis"></div>
-        <div class="tasks" id="tasks"></div>
+    <div class="stage">
+      <div class="roles" role="group" aria-label="Preview the workspace as">
+        <span>Preview it as a</span>
+        <button class="chip" data-role="principal" aria-pressed="true">Principal</button>
+        <button class="chip" data-role="coach" aria-pressed="false">Coach</button>
+        <button class="chip" data-role="founder" aria-pressed="false">Founder</button>
+        <button class="chip" data-role="supt" aria-pressed="false">Superintendent</button>
+        <button class="replay" id="replay" type="button">Replay the tab fold</button>
       </div>
-      <aside class="eddy">
-        <header><div class="av">E</div><div><b>Eddy</b><div class="muted">Your AI chief of staff</div></div></header>
-        <div class="log" id="log" style="display:grid;gap:10px"></div>
-        <div class="sugg" id="sugg"></div>
-      </aside>
+      <div class="win" id="win">
+        <div class="bar">
+          <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <div class="tabs" id="tabs"></div>
+        </div>
+        <div class="url"><span id="url">app.edxponential.com/today</span></div>
+        <div class="app" aria-live="polite">
+          <div class="chaos" id="chaos" aria-hidden="true">
+            <div class="toast">Compliance report due to authorizer today</div>
+            <div class="toast">Payroll portal: 2 timesheets missing</div>
+            <div class="toast">Board packet still needs budget numbers</div>
+            <div class="toast">47 unread in staff group chat</div>
+          </div>
+          <aside class="side">
+            <div class="me"><div class="av" id="av">LP</div><div><b id="who">Lena Park</b><div class="muted" id="org">Principal</div></div></div>
+            <ul id="menu"></ul>
+          </aside>
+          <div class="main" id="main">
+            <div class="mtop"><h3 id="greet">Good morning</h3><span class="muted" id="date"></span></div>
+            <div class="kpis" id="kpis"></div>
+            <div class="tasks" id="tasks"></div>
+          </div>
+          <aside class="eddy">
+            <header><div class="av">E</div><div><b>Eddy</b><div class="muted">Your AI chief of staff</div></div></header>
+            <div class="log" id="log"></div>
+            <div class="sugg" id="sugg"></div>
+          </aside>
+        </div>
+      </div>
+      <p class="sample">Sample workspace. People and numbers are illustrative.</p>
     </div>
-    <p class="sample">Sample workspace. Names and numbers are illustrative.</p>
   </div>
 </section>
 
-<section class="band" id="platform">
+<div class="strip">
   <div class="wrap">
-    <div class="pain">
-      <div>
-        <h2>Twenty tabs is not a system.</h2>
-        <p class="big">School leaders juggle a gradebook, an observation tool, a payroll portal, a board folder, three group chats and a spreadsheet that holds it all together. We've run schools that way. edXponential replaces the glue work, not the people.</p>
-      </div>
-      <div class="before" role="table" aria-label="Before and after">
-        <div class="row h" role="row"><span role="columnheader">Today</span><span></span><span role="columnheader">With edXponential</span></div>
-        <div class="row" role="row"><span class="was" role="cell">Observation notes in a doc nobody reopens</span><span class="arrow" aria-hidden="true">→</span><span class="now" role="cell">Coaching cycles that schedule the follow-up</span></div>
-        <div class="row" role="row"><span class="was" role="cell">Compliance dates on a sticky note</span><span class="arrow" aria-hidden="true">→</span><span class="now" role="cell">One calendar with reminders before they're due</span></div>
-        <div class="row" role="row"><span class="was" role="cell">Charter budget rebuilt every board cycle</span><span class="arrow" aria-hidden="true">→</span><span class="now" role="cell">A living five-year pro forma</span></div>
-        <div class="row" role="row"><span class="was" role="cell">Asking around for someone who's done it</span><span class="arrow" aria-hidden="true">→</span><span class="now" role="cell">Vetted EdVisors and peer circles by role</span></div>
-        <div class="row" role="row"><span class="was" role="cell">Sunday nights writing the family newsletter</span><span class="arrow" aria-hidden="true">→</span><span class="now" role="cell">Eddy drafts it from the week; you edit and send</span></div>
-      </div>
-    </div>
+    <span><b>7-day free trial</b> on every paid plan</span>
+    <span><b>Eddy included</b> on every plan, free too</span>
+    <span><b>Cancel anytime</b> from your billing page</span>
+    <span><b>Built by educators</b> who've run schools</span>
+  </div>
+</div>
 
-    <div class="pillars">
-      <div class="pil"><div class="verb">Coach</div><h3>Instruction and coaching</h3><p>Walkthroughs, coaching cycles and PD that stay connected.</p><ul><li>Observation templates by framework</li><li>Cycle tracking per teacher</li><li>Lesson and assessment drafts</li></ul></div>
-      <div class="pil"><div class="verb">Run</div><h3>Operations</h3><p>The back office in one view, for leaders who aren't accountants.</p><ul><li>Compliance calendar</li><li>Budget and staffing snapshots</li><li>Work orders and vendors</li></ul></div>
-      <div class="pil"><div class="verb">Build</div><h3>FounderX</h3><p>From charter idea to opening day, step by step.</p><ul><li>Application section builder</li><li>Five-year pro forma</li><li>Board recruiting and minutes</li></ul></div>
-      <div class="pil"><div class="verb">Connect</div><h3>Community and EdVisors</h3><p>Private circles by role, and advisors who've done the job.</p><ul><li>Principal, founder and executive circles</li><li>Book an EdVisor session</li><li>Live office hours</li></ul></div>
+<section class="band" id="tax">
+  <div class="wrap">
+    <h2>What's your Tab Tax?</h2>
+    <p class="lead">Every tool that doesn't talk to the others charges you in hours. Tick what eats your week, adjust the hours, and see what you'd get back.</p>
+    <div class="taxg">
+      <div>
+        <div class="setup">
+          <label for="role">I'm a
+            <select id="role">
+              <option value="ap">Assistant principal or dean</option>
+              <option value="coach">Instructional coach</option>
+              <option value="principal" selected>Principal</option>
+              <option value="founder">School founder</option>
+              <option value="exec">Superintendent or CEO</option>
+            </select>
+          </label>
+          <label for="rate">My time is worth
+            <select id="rate">
+              <option value="45">$45 an hour</option>
+              <option value="60" selected>$60 an hour</option>
+              <option value="80">$80 an hour</option>
+              <option value="110">$110 an hour</option>
+            </select>
+          </label>
+        </div>
+        <div class="rows" id="rows"></div>
+        <div class="share">
+          <label for="share"><span>Share Eddy and the playbooks could take off your plate</span><output id="shareo">40%</output></label>
+          <input type="range" id="share" min="10" max="70" step="5" value="40">
+        </div>
+      </div>
+      <aside class="res" aria-live="polite">
+        <div>
+          <div class="muted" style="color:#a3a4ab">You'd get back about</div>
+          <div class="big" id="hrs">0 <small>hours a week</small></div>
+        </div>
+        <dl>
+          <div><dt>Per school year (40 weeks)</dt><dd id="yr">0 h</dd></div>
+          <div><dt>Value of that time</dt><dd id="val">$0</dd></div>
+          <div><dt>Your plan per year</dt><dd id="cost">$0</dd></div>
+          <div><dt>Return on the plan</dt><dd id="roi">0×</dd></div>
+        </dl>
+        <div class="rec">
+          <p>Your plan</p>
+          <h3 id="plan">Prinxipals</h3>
+          <p id="why">Pays for itself in about 0 school days.</p>
+        </div>
+        <a class="btn or" id="planbtn" href="#pricing">Try Prinxipals free for 7 days</a>
+        <p class="note">Your estimates, not our promise. Eddy drafts; you still review.</p>
+      </aside>
     </div>
-    <p class="later">Also on the roadmap: TutorX for tutoring practices, OneJob for education hiring, and EducartX for selling your own resources. Members vote on what ships next.</p>
   </div>
 </section>
 
-<section class="band paper" id="how">
-  <div class="wrap how">
-    <div>
-      <h2>It sets itself up around your job.</h2>
-      <p class="big" style="font-size:18px;color:var(--soft);margin-top:16px">A principal, a coach and a founder need different tools on Monday morning. Tell Eddy your role and goals; the workspace shows those first and keeps the rest out of the way until you need it.</p>
-      <div class="human">
-        <h3>People decide. Eddy drafts.</h3>
-        <p>Eddy suggests, summarises and writes first drafts. Nothing goes to staff, families or your board until a person reviews it, and Eddy never makes decisions about individual students.</p>
-      </div>
+<section class="band paper" id="platform">
+  <div class="wrap">
+    <h2>Everything a school runs on, crossed at one <span class="x">X</span>.</h2>
+    <p class="lead">Every EdXponential product under one login, grouped by the job it does. Pick your role to see what you'd use first. The rest waits in your XSchool Box until you need it.</p>
+    <div class="filt" role="group" aria-label="Show tools for">
+      <button class="chip" data-f="all" aria-pressed="true">Everything</button>
+      <button class="chip" data-f="principal" aria-pressed="false">Principal</button>
+      <button class="chip" data-f="teacher" aria-pressed="false">Teacher</button>
+      <button class="chip" data-f="coach" aria-pressed="false">Coach</button>
+      <button class="chip" data-f="founder" aria-pressed="false">Founder</button>
+      <button class="chip" data-f="exec" aria-pressed="false">Executive</button>
+      <button class="chip" data-f="ops" aria-pressed="false">Operations</button>
+      <button class="chip" data-f="tutor" aria-pressed="false">Tutor</button>
+      <span class="count" id="count"></span>
     </div>
-    <ol class="steps">
-      <li><div><b>Create your account</b><span>Sign up with your work email. We verify educators before they join member circles.</span></div></li>
-      <li><div><b>Answer five questions</b><span>Role, school type, team size, this year's goals, the tools you already use.</span></div></li>
-      <li><div><b>Get a workspace built for you</b><span>Only the tools that fit your role appear. The rest wait in your XSchool Box.</span></div></li>
-      <li><div><b>Bring your data, or don't</b><span>Start with templates, or connect Google Workspace or Microsoft 365. Student systems connect only with your district's approval.</span></div></li>
-      <li><div><b>Meet your circle</b><span>Join a peer group of leaders in the same role, and book an EdVisor when you're stuck.</span></div></li>
-    </ol>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section class="band" id="eddy">
+  <div class="wrap rule">
+    <div>
+      <h2>Eddy drafts. You decide.</h2>
+      <p class="lead">Eddy learns your role, your school and your goals, then writes the first draft of the newsletter, the observation feedback, the board memo and the budget scenario. Nothing reaches staff, families or your board until a person approves it, and Eddy never makes decisions about individual students.</p>
+    </div>
+    <div class="flow">
+      <div><b>You ask</b><span>"Draft Thursday's family update from this week's calendar."</span></div>
+      <div><b>Eddy drafts</b><span>Pulls the dates, writes in your voice, flags what it isn't sure of.</span></div>
+      <div><b>You approve</b><span>Edit, send, done. Ten minutes instead of an evening.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="coaching">
+  <div class="wrap">
+    <h2>Advice from people who've done the job.</h2>
+    <p class="lead">Software gets you organised. People get you unstuck. Every member can book vetted EdVisors, and three coaching programs go deeper.</p>
+    <div class="progs">
+      <div class="prog"><div class="len">8 weeks</div><h3>Leadership Sprint</h3><p>One-to-one coaching to clarify your next quarter and lead it with confidence.</p><div class="for">For principals, deans and directors</div></div>
+      <div class="prog"><div class="len">12 weeks</div><h3>Founder Accelerator</h3><p>Group sessions plus one-to-one coaching to take your venture from traction to scale.</p><div class="for">For education founders</div></div>
+      <div class="prog"><div class="len">6 sessions</div><h3>Career Pivot</h3><p>Map your move into education leadership or edtech, with a plan you can act on.</p><div class="for">For career changers</div></div>
+    </div>
+    <div class="match">
+      <div><b>Tell us the problem</b>Your context and goals, in a few lines.</div>
+      <div><b>Get a shortlist of three</b>EdVisors whose lived experience fits.</div>
+      <div><b>Free intro call</b>Pick the one who clicks. Continue at your pace.</div>
+    </div>
   </div>
 </section>
 
 <section class="band" id="pricing">
   <div class="wrap">
-    <h2>Priced per leader, not per building.</h2>
-    <p style="color:var(--soft);margin-top:12px;font-size:18px">Every plan includes Eddy. Start free and upgrade when the work calls for it.</p>
+    <h2>Pick your <span class="x">X</span>. Try it free for 7 days.</h2>
+    <p class="lead">Every plan includes everything in the one before it, and Eddy. Cancel during the trial and you pay nothing.</p>
     <div class="bill" role="group" aria-label="Billing period"><button id="bm" aria-pressed="true">Monthly</button><button id="ba" aria-pressed="false">Annual, save 20%</button></div>
     <div class="tiers" id="tiers"></div>
-    <div class="apply">
-      <div><h3>Executive Entourage</h3><p>For CEOs and superintendents: concierge support and an executive command center. From $499/mo.</p></div>
-      <div><h3>EdVisors</h3><p>Proven leaders who advise member schools. Verified profile and paid advisory placements. By application.</p></div>
-      <div><h3>Boarderx</h3><p>Governance training and peer councils for current and aspiring school board members. By application.</p></div>
+    <div class="more">
+      <div><h3>Districts and networks</h3><p>Seats for every leader, private communities and a custom rollout. Quote, then a 30-minute discovery call.</p><a href="https://edxponential.org/enterprise">Request an enterprise quote →</a></div>
+      <div><h3>Become an EdVisor</h3><p>Advise member schools with a verified profile, paid placements and referral revenue share. $129/mo.</p><a href="https://edxponential.org/edvisor-application">Apply to advise →</a></div>
+      <div><h3>Boarderx</h3><p>Governance training, fiduciary playbooks and peer councils for current and aspiring board members.</p><a href="https://edxponential.org/request-access">Apply to Boarderx →</a></div>
     </div>
   </div>
 </section>
 
 <section class="band paper" id="trust">
-  <div class="wrap trust">
+  <div class="wrap tg">
     <div>
-      <h2>Student data stays under your district's rules.</h2>
-      <p style="color:var(--soft);margin-top:16px;font-size:18px">Schools trust us with information about children. Here is exactly what we commit to, in plain words.</p>
+      <h2>Fair questions.</h2>
+      <p class="lead">The things leaders ask before they put a card down.</p>
+      <div style="margin-top:28px">
+        <h3>Student data, in plain words</h3>
+        <div class="tlist" style="margin-top:16px">
+          <div><b>Never sold or used for ads</b><span>Student data isn't sold, rented or used to target advertising.</span></div>
+          <div><b>Not used to train AI</b><span>Your school's records don't train Eddy or any outside model.</span></div>
+          <div><b>Role-based access</b><span>Teachers see their students; operators see operations.</span></div>
+          <div><b>Yours to export or delete</b><span>Take your data with you, or have it deleted, on request.</span></div>
+        </div>
+        <p class="draft">Draft commitments. Confirm each with counsel before this page goes live.</p>
+      </div>
     </div>
     <div>
-      <div class="tlist">
-        <div><b>FERPA and COPPA aligned</b><span>We act as a school official under your direction, and sign your data-privacy agreement.</span></div>
-        <div><b>Never sold, never used for ads</b><span>Student data isn't sold, rented or used to target advertising. Ever.</span></div>
-        <div><b>Not used to train AI models</b><span>Your school's records aren't used to train Eddy or any outside model.</span></div>
-        <div><b>Role-based access</b><span>A teacher sees their students. An operator sees operations. Admins control the rest.</span></div>
-        <div><b>Export or delete anytime</b><span>Take your data with you, or have it deleted, on request.</span></div>
-        <div><b>Encrypted in transit and at rest</b><span>Single sign-on with Google or Microsoft available on school plans.</span></div>
-      </div>
-      <p class="draft">Draft commitments for launch. Each needs confirming with counsel and your vendor before this page goes live.</p>
+      <details open><summary>How is this different from the AI tools I already use?</summary><p>Most AI tools write a lesson or an email and stop. EdXponential is where the work lives: your coaching cycles, compliance dates, budget, hiring and board prep, so Eddy drafts from your real context, and a network of people who've done the job is one click away.</p></details>
+      <details><summary>What happens when the trial ends?</summary><p>Your plan starts on day 8 at the price you chose. Cancel before then from your billing page and you're never charged. You can drop to the free EdXplorer plan anytime and keep your account.</p></details>
+      <details><summary>Do I need my district's approval?</summary><p>Not to use it for your own leadership work. Connecting student information systems or rolling it out to staff goes through your district's normal review, and our enterprise team helps with the paperwork.</p></details>
+      <details><summary>Can my whole leadership team join?</summary><p>Yes. Each leader picks the plan that fits their role, or your organization can buy seats together on an enterprise quote.</p></details>
+      <details><summary>Which plan should I choose?</summary><p>APs, deans and coaches usually start with Potentialx. Principals choose Prinxipals. Founders choose Founderx Sphere. Superintendents and CEOs choose Executive Entourage. The Tab Tax calculator above picks for you.</p></details>
+      <details><summary>Is there an app?</summary><p>EdXponential runs in any browser today, on laptop, tablet or phone. Native iOS and Android apps are in development.</p></details>
     </div>
   </div>
 </section>
 
-<section class="band join" id="join">
-  <div class="wrap jgrid">
-    <div>
-      <h2>Join the founding cohort.</h2>
-      <p>We're opening edXponential to a small group of principals, coaches and founders first. Founding members get the free tier for life, a direct line to the team, and a vote on the roadmap.</p>
+<section class="band final">
+  <div class="wrap">
+    <h2>Close the tabs.</h2>
+    <p class="lead">Start free, or try any paid plan for 7 days. Your first week back is on us.</p>
+    <div class="cta">
+      <a class="btn or" href="#pricing">Start your 7-day free trial</a>
+      <a class="btn line" href="https://edxponential.org/request-access">Create a free account</a>
     </div>
-    <form id="f" novalidate>
-      <div><label for="fname">Name</label><input id="fname" autocomplete="name" required></div>
-      <div><label for="femail">Work email</label><input id="femail" type="email" autocomplete="email" required></div>
-      <div><label for="frole">Your role</label>
-        <select id="frole"><option>Principal or assistant principal</option><option>Instructional coach</option><option>School founder</option><option>Superintendent or network leader</option><option>Teacher or tutor</option><option>Other</option></select></div>
-      <button class="btn hi" type="submit">Request my spot</button>
-      <div class="ok" id="ok" role="status">Thanks. This is a design preview, so nothing was sent. On the live site this would add you to the founding cohort list.</div>
-    </form>
   </div>
 </section>
 </main>
 
-<footer id="login">
-  <div class="wrap">
-    <div><a class="logo" href="#top" style="color:var(--ink)">ed<b style="color:var(--cob)">X</b>ponential</a><p class="muted" style="margin-top:6px">One workspace for school leaders. Built by educators.</p></div>
-    <nav aria-label="Footer">
-      <a href="#platform">Platform</a><a href="#pricing">Pricing</a><a href="#trust">Student data and privacy</a><a href="#join">Contact</a><a href="#top">Investor relations</a><a href="#top">Terms</a>
-    </nav>
-    <p class="muted">© 2026 edXponential</p>
+<footer>
+  <div class="wrap fgrid">
+    <div><a class="logo w" href="#top">Ed<i>X</i>ponential</a><p style="margin-top:8px">Learn. Lead. Transform.<br>The operating system for school leaders.</p></div>
+    <div><h4>Product</h4><ul><li><a href="#platform">Platform</a></li><li><a href="#eddy">Eddy</a></li><li><a href="#pricing">Pricing</a></li><li><a href="https://edxponential.org/enterprise">Enterprise</a></li></ul></div>
+    <div><h4>People</h4><ul><li><a href="https://edxponential.org/coaching">Coaching</a></li><li><a href="https://edxponential.org/communities">Communities</a></li><li><a href="https://edxponential.org/edvisors">Find an EdVisor</a></li><li><a href="https://edxponential.org/edvisor-application">Become an EdVisor</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="https://edxponential.org/contact">Contact</a></li><li><a href="https://edxponential.org/support">Support</a></li><li><a href="https://edxponential.org/privacy">Privacy</a></li><li><a href="https://edxponential.org/terms">Terms</a></li></ul></div>
   </div>
+  <p class="wrap" style="margin-top:28px;font-size:14px">© 2026 EdXponential</p>
 </footer>
+
+<div class="mcta" aria-hidden="false"><span id="mtext"><b>7 days free</b><br>on every paid plan</span><a class="btn or" href="#pricing">Start free trial</a></div>
 
 <script>
 {
-const R={
-  principal:{av:'LP',who:'Lena Park',org:'Principal, K-8 charter',menu:['Today','Coaching','Walkthroughs','Family comms','Compliance','Community'],greet:'Good morning, Lena',date:'Week 14 of 36',
-    k:[['12','coaching cycles open'],['3','compliance dates this month'],['4.5 h','drafted by Eddy this week']],
-    t:[['7:45','Walkthrough: grade 3 reading block','Coaching'],['9:30','Debrief with Ms. Alvarez, cycle 2 of 4','Coaching'],['11:00','Fire drill log due to authorizer','Compliance'],['2:15','Review family newsletter draft','Eddy draft']],
-    e:['You have two debriefs today and no notes yet for Mr. Cole. Want a draft agenda from last week\'s walkthrough?'],
-    s:['Draft Thursday\'s family newsletter','Summarise this week\'s walkthroughs','What compliance items are due in 30 days?']},
-  coach:{av:'MR',who:'Marcus Reed',org:'Instructional coach, district',menu:['Today','My teachers','Cycles','Lesson studio','PD library','Community'],greet:'Good morning, Marcus',date:'Week 14 of 36',
-    k:[['9','teachers in active cycles'],['22','observations this month'],['6','lessons drafted for review']],
-    t:[['8:10','Model lesson: fractions on a number line','Cycle'],['10:00','Co-plan with grade 5 team','Planning'],['1:00','Observe Ms. Grant, focus on checks for understanding','Cycle'],['3:30','PD session prep: student discourse','PD']],
-    e:['Ms. Grant\'s last two observations flagged wait time. I pulled three short clips and a look-for checklist for today.'],
-    s:['Build a 4-week cycle for a new teacher','Turn my notes into feedback','Find a discourse protocol for grade 5']},
-  founder:{av:'AB',who:'Aisha Bello',org:'Founder, charter in planning',menu:['Today','Application','Pro forma','Board','Enrollment','EdVisors'],greet:'Good morning, Aisha',date:'142 days to submission',
-    k:[['7 of 12','application sections drafted'],['$2.4M','year-one budget'],['5 of 7','board seats filled']],
-    t:[['9:00','Finish education plan narrative','Application'],['11:30','EdVisor call: facilities financing','EdVisors'],['2:00','Update pro forma with new lease quote','Finance'],['6:30','Board recruiting coffee','Board']],
-    e:['Your year-two enrollment assumes 96% retention. Similar schools in your state average closer to 88%. Want to see the budget at 88%?'],
-    s:['Draft my mission and vision section','Stress-test the five-year budget','What do reviewers flag most often?']},
-  supt:{av:'DO',who:'Dana Ortiz',org:'Superintendent, 14 schools',menu:['Today','Schools','Principals','Board','Budget','Community'],greet:'Good morning, Dana',date:'Board meeting in 6 days',
-    k:[['14','schools'],['3','principals asked for support'],['2','board items need review']],
-    t:[['8:00','Cabinet meeting','Leadership'],['10:30','Site visit: Lincoln Middle','Schools'],['1:30','Review board packet draft','Board'],['4:00','Principal circle office hours','Community']],
-    e:['I drafted the board packet summary from the three committee reports. Two figures in the facilities report don\'t match the budget. Want me to show where?'],
-    s:['Summarise principal check-ins this week','Draft the board packet cover memo','Compare attendance across schools']}
-};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let cur='principal';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* tab fold */
+const TABS=[['Gradebook','#4b8bf5'],['Observation notes.docx','#2b6cd8'],['Payroll portal','#16a34a'],['Board packet final_v7','#9333ea'],['Compliance tracker.xlsx','#15803d'],['Family newsletter','#f59e0b'],['Staff group chat','#0ea5e9'],['Job posting site','#e11d48'],['Budget model.xlsx','#15803d'],['PD slides','#ea580c'],['IEP calendar','#64748b'],['Inbox (214)','#dc2626']];
+$('tabs').innerHTML=TABS.map(([t,c])=>`<div class="tab" style="--c:${c}">${esc(t)}</div>`).join('')+'<div class="tab edx">EdXponential</div>';
+const win=$('win');let foldT;
+const fold=()=>{win.classList.remove('done');clearTimeout(foldT);foldT=setTimeout(()=>win.classList.add('done'),reduce?0:1600)};
+const tabEls=[...document.querySelectorAll('.tab:not(.edx)')];
+tabEls.forEach((t,i)=>t.style.transitionDelay=(i*55)+'ms');
+$('replay').addEventListener('click',fold);
+fold();
+
+/* role preview */
+const R={
+  principal:{av:'LP',who:'Lena Park',org:'Principal, K-8',menu:['Today','Coaching','Walkthroughs','Family comms','Compliance','Community'],greet:'Good morning, Lena',date:'Week 14 of 36',url:'today',
+    k:[['12','coaching cycles open'],['3','compliance dates this month'],['4.5 h','drafted by Eddy this week']],
+    t:[['7:45','Walkthrough: grade 3 reading block','Coaching'],['9:30','Debrief with Ms. Alvarez, cycle 2 of 4','Coaching'],['11:00','Fire drill log due to authorizer','Compliance'],['2:15','Review family newsletter draft','Eddy draft']],
+    e:'Two debriefs today and no notes yet for Mr. Cole. Want a draft agenda from last week\'s walkthrough?',
+    s:['Draft Thursday\'s family newsletter','Summarise this week\'s walkthroughs','What compliance items are due in 30 days?']},
+  coach:{av:'MR',who:'Marcus Reed',org:'Instructional coach',menu:['Today','My teachers','Cycles','Lesson studio','PD library','Community'],greet:'Good morning, Marcus',date:'Week 14 of 36',url:'coaching',
+    k:[['9','teachers in active cycles'],['22','observations this month'],['6','lessons drafted for review']],
+    t:[['8:10','Model lesson: fractions on a number line','Cycle'],['10:00','Co-plan with grade 5 team','Planning'],['1:00','Observe Ms. Grant: checks for understanding','Cycle'],['3:30','Prep PD on student discourse','Eddy draft']],
+    e:'Ms. Grant\'s last two observations flagged wait time. I pulled a look-for checklist and two practice routines for today.',
+    s:['Build a 4-week cycle for a new teacher','Turn my notes into feedback','Find a discourse protocol for grade 5']},
+  founder:{av:'AB',who:'Aisha Bello',org:'Founder, charter in planning',menu:['Today','Application','Pro forma','Board','Enrollment','EdVisors'],greet:'Good morning, Aisha',date:'142 days to submission',url:'founderx',
+    k:[['7 of 12','application sections drafted'],['$2.4M','year-one budget'],['5 of 7','board seats filled']],
+    t:[['9:00','Finish education plan narrative','Application'],['11:30','EdVisor call: facilities financing','EdVisors'],['2:00','Update pro forma with new lease quote','Finance'],['6:30','Board recruiting coffee','Board']],
+    e:'Your year-two plan assumes 96% retention. Want to see the budget at 88% as a stress test before reviewers ask?',
+    s:['Draft my mission and vision section','Stress-test the five-year budget','What do reviewers flag most often?']},
+  supt:{av:'DO',who:'Dana Ortiz',org:'Superintendent, 14 schools',menu:['Today','Schools','Principals','Board','Budget','Community'],greet:'Good morning, Dana',date:'Board meeting in 6 days',url:'executive',
+    k:[['14','schools'],['3','principals asked for support'],['2','board items need review']],
+    t:[['8:00','Cabinet meeting','Leadership'],['10:30','Site visit: Lincoln Middle','Schools'],['1:30','Review board packet draft','Eddy draft'],['4:00','Principal circle office hours','Community']],
+    e:'I drafted the board packet summary from three committee reports. Two facilities figures don\'t match the budget. Want me to show where?',
+    s:['Summarise principal check-ins this week','Draft the board packet cover memo','Compare attendance across schools']}
+};
 const render=role=>{
-  const r=R[role];cur=role;
-  $('av').textContent=r.av;$('who').textContent=r.who;$('org').textContent=r.org;$('greet').textContent=r.greet;$('date').textContent=r.date;
+  const r=R[role];
+  $('av').textContent=r.av;$('who').textContent=r.who;$('org').textContent=r.org;$('greet').textContent=r.greet;$('date').textContent=r.date;$('url').textContent='app.edxponential.com/'+r.url;
   $('menu').innerHTML=r.menu.map((m,i)=>`<li class="${i?'':'on'}">${esc(m)}</li>`).join('');
   $('kpis').innerHTML=r.k.map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><small>${esc(l)}</small></div>`).join('');
-  $('tasks').innerHTML=r.t.map(([t,x,g])=>`<div class="task"><time>${esc(t)}</time><span>${esc(x)}</span><span class="tag">${esc(g)}</span></div>`).join('');
-  $('log').innerHTML=r.e.map(x=>`<div class="bub">${esc(x)}</div>`).join('');
+  $('tasks').innerHTML=r.t.map(([t,x,g])=>`<div class="task"><time>${esc(t)}</time><span>${esc(x)}</span><span class="tag${g==='Eddy draft'?' ai':''}">${esc(g)}</span></div>`).join('');
+  $('log').innerHTML=`<div class="bub">${esc(r.e)}</div>`;
   $('sugg').innerHTML=r.s.map(x=>`<button type="button">${esc(x)}</button>`).join('');
 };
-document.querySelectorAll('.chip').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
-  const m=$('main');m.classList.add('fade');setTimeout(()=>{render(b.dataset.role);m.classList.remove('fade')},140);
+document.querySelectorAll('.roles .chip').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.roles .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));
+  const m=$('main');m.style.opacity=.2;setTimeout(()=>{render(b.dataset.role);m.style.opacity=1},reduce?0:150);
 }));
 $('sugg').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;
   const log=$('log');
-  log.insertAdjacentHTML('beforeend',`<div class="bub you">${esc(b.textContent)}</div><div class="bub">On it. I'll put a draft in your review queue in a minute. Nothing is sent until you approve it.</div>`);
-  while(log.children.length>4)log.removeChild(log.firstChild);
+  log.insertAdjacentHTML('beforeend',`<div class="bub you">${esc(b.textContent)}</div><div class="bub">On it. A draft will be in your review queue shortly. Nothing is sent until you approve it.</div>`);
+  while(log.children.length>3)log.removeChild(log.firstChild);
   b.remove();
 });
-render(cur);
+render('principal');
 
-const T=[
-  {n:'EdXplorer',who:'Anyone curious',m:0,f:['Create a profile','Browse courses and circles','See available EdVisors','Eddy, 20 requests a month'],c:'Start free'},
-  {n:'Potentialx',who:'APs, deans, coaches',m:29,f:['Everything in EdXplorer','Coaching cycles and observations','Leadership growth pathways','Unlimited Eddy'],c:'Choose Potentialx'},
-  {n:'Prinxipals',who:'Principals',m:99,f:['Everything in Potentialx','Operations playbooks','Compliance calendar and toolkit','Principal peer circle'],c:'Choose Prinxipals',p:1},
-  {n:'Founderx Sphere',who:'Founders and school builders',m:199,f:['Everything in Prinxipals','FounderX application builder','Five-year pro forma','Capital readiness reviews'],c:'Choose Founderx'}
+/* plans */
+const P={free:{n:'EdXplorer',m:0},pot:{n:'Potentialx',m:29},pri:{n:'Prinxipals',m:99},fou:{n:'Founderx Sphere',m:199},exe:{n:'Executive Entourage',m:499}};
+const ROLEPLAN={ap:'pot',coach:'pot',principal:'pri',founder:'fou',exec:'exe'};
+const TIERS=[
+  {k:'free',who:'Anyone exploring',f:['Your account and profile','Browse courses','View communities','See available EdVisors','Eddy included'],c:'Create free account'},
+  {k:'pot',who:'APs, deans, specialists and coaches',f:['Everything in EdXplorer','Coaching cycles and observation','Leadership growth pathways'],c:'Start free trial'},
+  {k:'pri',who:'Principals',f:['Everything in Potentialx','Coaching tools','Operations playbooks','Compliance toolkit'],c:'Start free trial'},
+  {k:'fou',who:'Founders and school builders',f:['Everything in Prinxipals','Strategy frameworks','Growth tooling','Capital readiness'],c:'Start free trial'},
+  {k:'exe',who:'Superintendents, CEOs and C-suite',f:['Everything in Founderx Sphere','Executive command center','Concierge support','Priority access to EdVisors'],c:'Start free trial'}
 ];
-let annual=false;
-const tiers=()=>{$('tiers').innerHTML=T.map(t=>{
-  const v=annual?Math.round(t.m*.8):t.m;
-  return `<div class="tier${t.p?' pick':''}"><h3>${esc(t.n)}</h3><div class="who">${esc(t.who)}</div><div class="price">${v?'$'+v:'Free'}${v?'<small> /mo'+(annual?', billed yearly':'')+'</small>':''}</div><ul>${t.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn ${t.p?'hi':'ghost'}" href="#join">${esc(t.c)}</a></div>`}).join('')};
-const setBill=a=>{annual=a;$('bm').setAttribute('aria-pressed',!a);$('ba').setAttribute('aria-pressed',a);tiers()};
+let annual=false,pick='pri';
+const monthly=m=>annual?Math.round(m*.8):m;
+const tiers=()=>{$('tiers').innerHTML=TIERS.map(t=>{
+  const p=P[t.k],v=monthly(p.m),on=t.k===pick;
+  return `<div class="tier${on?' pick':''}">${on?'<span class="badge">Your best fit</span>':''}<h3>${esc(p.n)}</h3><div class="who">${esc(t.who)}</div><div class="price">${v?'$'+v:'Free'}${v?'<small> /mo'+(annual?', billed yearly':'')+'</small>':'<small> forever</small>'}</div><ul>${t.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn ${on?'or':'line'}" href="https://edxponential.org/${t.k==='free'?'request-access':'pricing'}">${esc(t.c)}</a>${p.m?'<div class="trial">7 days free, then $'+v+'/mo</div>':''}</div>`}).join('')};
+const setBill=a=>{annual=a;$('bm').setAttribute('aria-pressed',!a);$('ba').setAttribute('aria-pressed',a);tiers();calc()};
 $('bm').addEventListener('click',()=>setBill(false));$('ba').addEventListener('click',()=>setBill(true));
-tiers();
 
-$('f').addEventListener('submit',e=>{
-  e.preventDefault();
-  const em=$('femail'),nm=$('fname');
-  em.style.borderColor=nm.style.borderColor='';
-  if(!nm.value.trim()){nm.style.borderColor='#e4002b';nm.focus();return}
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em.value)){em.style.borderColor='#e4002b';em.focus();return}
-  $('ok').style.display='block';
-});
+/* tab tax */
+const TASKS=[
+  ['obs','Observation notes and feedback','Writing up walkthroughs',3,['ap','coach','principal']],
+  ['comms','Family and staff communications','Newsletters, updates, replies',2,['ap','principal','exec']],
+  ['data','Rebuilding reports for meetings','Copying numbers between tools',2.5,['ap','coach','principal','exec']],
+  ['comp','Chasing compliance deadlines','Logs, filings, authorizer asks',1.5,['principal','founder','exec']],
+  ['find','Hunting for templates and resources','Lesson plans, rubrics, policies',1.5,['ap','coach']],
+  ['switch','Switching between tools and logins','The tab tax itself',2,['ap','coach','principal','founder','exec']],
+  ['board','Board prep and memos','Packets, minutes, summaries',1.5,['founder','exec']],
+  ['budget','Budget and pro forma updates','Scenarios, line items',1.5,['founder','exec','principal']],
+  ['hire','Hiring: posts, screening, scheduling','Finding and vetting staff',1,['principal','founder','exec']]
+];
+const st={};
+const setRole=r=>{TASKS.forEach(([k,,,h,roles])=>st[k]={on:roles.includes(r),h});pick=ROLEPLAN[r];rows();tiers();calc()};
+const rows=()=>{$('rows').innerHTML=TASKS.map(([k,l,s])=>`<div class="trow${st[k].on?'':' off'}"><input type="checkbox" id="t-${k}" data-k="${k}" ${st[k].on?'checked':''}><label for="t-${k}">${esc(l)}<small>${esc(s)}</small></label><div class="step"><button type="button" data-k="${k}" data-d="-0.5" aria-label="Fewer hours for ${esc(l)}">−</button><output id="o-${k}">${st[k].h} h/wk</output><button type="button" data-k="${k}" data-d="0.5" aria-label="More hours for ${esc(l)}">+</button></div></div>`).join('')};
+$('rows').addEventListener('change',e=>{const k=e.target.dataset.k;if(!k)return;st[k].on=e.target.checked;e.target.closest('.trow').classList.toggle('off',!st[k].on);calc()});
+$('rows').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;st[k].h=Math.min(15,Math.max(0,st[k].h+ +b.dataset.d));$('o-'+k).textContent=st[k].h+' h/wk';if(!st[k].on){st[k].on=true;$('t-'+k).checked=true;b.closest('.trow').classList.remove('off')}calc()});
+const fmt=n=>'$'+Math.round(n).toLocaleString('en-US');
+const calc=()=>{
+  const share=+$('share').value/100,rate=+$('rate').value;
+  const wk=TASKS.reduce((a,[k])=>a+(st[k].on?st[k].h:0),0)*share;
+  const yr=wk*40,val=yr*rate,p=P[pick],cost=monthly(p.m)*12;
+  $('shareo').textContent=Math.round(share*100)+'%';
+  $('hrs').innerHTML=`${wk.toFixed(1)} <small>hours a week</small>`;
+  $('yr').textContent=Math.round(yr)+' h';$('val').textContent=fmt(val);$('cost').textContent=cost?fmt(cost):'Free';
+  $('roi').textContent=cost?(val/cost).toFixed(1)+'×':'∞';
+  $('plan').textContent=p.n+(cost?` · $${monthly(p.m)}/mo`:'');
+  const perDay=val/200;
+  $('why').textContent=cost&&perDay>0?`At your numbers it pays for itself in about ${Math.max(1,Math.ceil(cost/perDay))} school days.`:'Tick at least one task to see your return.';
+  $('planbtn').textContent=`Try ${p.n} free for 7 days`;
+  $('mtext').innerHTML=wk>0?`<b>${wk.toFixed(1)} h/week back</b><br>with ${esc(p.n)}`:'<b>7 days free</b><br>on every paid plan';
+};
+$('role').addEventListener('change',e=>setRole(e.target.value));
+$('rate').addEventListener('change',calc);
+$('share').addEventListener('input',calc);
+setRole('principal');
+
+/* capabilities */
+const JOBS=[
+  ['Lead','Run the building and the system',[
+    ['Leadership OS','Walkthroughs, coaching cycles, culture and family comms in one calm view.',['principal','coach','exec']],
+    ['Daida Baixed','A school-wide data command center with academic and SPED views, alerts and AI forecasts.',['principal','exec']],
+    ['Xschores','Early-warning alerts on student risk, a culture log and benchmarks.',['principal','exec']],
+    ['GoaledXschool','SMART goals, performance scores, master schedule and an AI-drafted school improvement plan.',['principal','exec']]]],
+  ['Teach','Plan, grade and support every learner',[
+    ['ClassifiedX','Build courses, syllabi and assessments with AI, then publish to your LMS.',['teacher','coach']],
+    ['GraiedX','Gradebook, voice grading, standards tracking, family reports and student incentives.',['teacher','principal']],
+    ['EdXportante','A curriculum and content engine, plus a marketplace for what you make.',['teacher','coach']],
+    ['PerSpEdxtives','Special education: IEPs, goals, services, meetings and compliance, with AI drafting.',['teacher','principal','exec']]]],
+  ['Build','Open a school, or the next one',[
+    ['FounderX','Charter application builder, finance, compliance, governance and strategy, step by step.',['founder']],
+    ['BoardX','Recruit, onboard and run your board, with minutes and trackers.',['founder','exec']],
+    ['Deal Room','Pitch readiness scores and introductions to aligned education funders.',['founder']]]],
+  ['Run','The back office, without the back pain',[
+    ['OperationX','HR, payroll, finance, procurement, facilities, inventory, safety and vendors.',['ops','principal','exec','founder']]]],
+  ['Grow','Hire, tutor, sell and broadcast',[
+    ['OneJob','Education hiring with AI scoring, applicant tracking and interview scheduling.',['principal','exec','ops','founder']],
+    ['TutorX','Teacher-led tutoring and intervention: referrals, bookings, plans and parent comms.',['tutor','teacher']],
+    ['EducartX','Your own storefront for courses, downloads and merch, with creator payouts.',['teacher','tutor','coach']],
+    ['TubedX','Video library, live events and your school\'s own channel.',['exec','coach']]]],
+  ['Connect','People who\'ve done it',[
+    ['Communities','Private circles for principals, founders and executives, with monthly peer intros.',['principal','founder','exec','coach','teacher','tutor']],
+    ['EdVisors','Vetted advisors matched to your problem: a shortlist of three and a free intro.',['principal','founder','exec','coach']],
+    ['Eddy','Your AI chief of staff across every product, on every plan.',['principal','teacher','coach','founder','exec','ops','tutor']]]]
+];
+const TOTAL=JOBS.reduce((a,j)=>a+j[2].length,0);
+const caps=f=>{let n=0;$('jobs').innerHTML=JOBS.map(([j,s,mods])=>`<div class="job"><div><h3>${esc(j)}</h3><p>${esc(s)}</p></div><div class="mods">${mods.map(([m,d,r])=>{const hit=f==='all'||r.includes(f);if(hit)n++;return `<div class="mod${f==='all'?'':hit?' hit':' dim'}"><b>${esc(m)}</b><p>${esc(d)}</p></div>`}).join('')}</div></div>`).join('');
+  $('count').textContent=f==='all'?`${n} products, one login`:`${n} of ${TOTAL} are for you on day one`};
+document.querySelectorAll('.filt .chip').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filt .chip').forEach(c=>c.setAttribute('aria-pressed',c===b));caps(b.dataset.f)}));
+caps('all');
 }
 </script>
 </body>
