@@ -1,0 +1,40 @@
+# EdXponential: project memory
+
+Read this first in every session. The full source of truth is `redesign/EDXPONENTIAL-BRIEF.md`. Keep both files current when anything changes.
+
+## Brand (non-negotiable)
+- Spelling is **EdXponential**: capital E, capital X. Never "edXponential". URLs and domains stay lowercase.
+- Wordmark: "Ed" + an orange skewed X (#FF5A1F, skewX(-8deg), 1.3em) + "ponential", in Outfit 800. Text in Inter.
+- Palette: black #0B0B0C, white, orange #FF5A1F as the only primary-action colour, grey #F4F4F5 panels.
+- Tagline: "Learn. Lead. Transform." Hook: **"Twenty tabs. One X."** Assistant: **Eddy**, your AI chief of staff ("Eddy drafts. You decide.").
+- Goal of the website: **convert visitors into paying buyers.** One primary CTA: "Start free trial" / "Claim founding pricing".
+
+## Where things live
+- **Live site: edxponential.org, built on Lovable.** Project ID `189935c5-29ad-4f81-b965-e51fd18f61b7`. This project is NOT visible in the connected Lovable workspaces ("Candido's Lovable", "Marc-Yves' Lovable"). The owner must transfer it into "Candido's Lovable" or reconnect with the account that owns it. Then send `redesign/LOVABLE-BUILD-PROMPT.md` to it, with `redesign/index.html`, the demo MP4 and `redesign/legal/*.md` attached.
+- **This repo (Base44 app) is NOT live.** Treat it as reference only. It is a public GitHub repo; recommend making it private.
+- Working branch: `claude/awesome-knuth-fz2n5i`.
+
+## Approved deliverables (in `redesign/`)
+- `index.html`: the approved v2 homepage (hero tab-fold, role preview, Tab Tax ROI calculator, 19 products by job, coaching, Founding 500 pricing with countdown, FAQ, legal links). Artifact: https://claude.ai/artifact/McV5uiwHwfS3eTnMEZprhF
+- `legal/terms.md`, `legal/privacy.md`, `legal/refunds.md` (+ `legal/index.html`): client-ready drafts, effective Dec 3, 2026. Artifact: https://claude.ai/artifact/5EBZ3rFc3PaYc189NErfYY
+- `demo/edxponential-demo-90s.mp4` (1080p, captions burned in), `demo/demo.html` (frame-accurate source), `demo/SCRIPT.md` (VO script and ad cut-downs).
+- `RED-TEAM-REVIEW.md`, `RED-TEAM-REVIEW-V2.md`: findings and fix order.
+- `LOVABLE-BUILD-PROMPT.md`: the full build spec for the live site.
+
+## Decisions the owner has made
+- All 19 products are **live**. Remove "waitlist" and "invite-only" everywhere.
+- **No founder faces or bios** on the site.
+- **Founding 500 offer (approved):** 40% off for life for the first 500 paid members or until **March 31, 2027 (11:59 PM ET)**, whichever comes first. Founding prices: Potentialx $17 (list $29), Prinxipals $59 ($99), Founderx Sphere $119 ($199), Executive Entourage $299 ($499). Includes a 30-day money-back guarantee on the first charge, the Founders' Circle (monthly live sessions), a founding badge and a roadmap vote. It does not stack with the 20% annual discount. It is lost on cancellation or a lapse of more than 30 days. Stripe coupon `FOUNDING40` (forever, max 500). Never show a seats-left number that doesn't come from the database.
+- Standard terms: 7-day free trial on paid plans, cancel anytime, annual saves 20%, Eddy on every plan. EdVisors $129/mo (an advisor plan, not a leader tier). Boarderx by application. Enterprise by quote.
+- Legal drafts are to be **client-ready without lawyer review for now**; the owner will revise later. Owner to verify: governing law (drafted as Delaware), the arbitration clause, and the mailboxes support@ / privacy@ / legal@ / security@edxponential.org.
+- Skip the Stripe webhook and paywall-bypass findings (the owner already knows about them).
+
+## Never publish
+- Fake partners or logos (KIPP, Harvard GSE and others).
+- Unproven stats (50k+, 320M+ and others).
+- Invented testimonials.
+- SOC 2, PCI or "FERPA-compliant" badges without proof.
+- The /invest page or any public investment checkout.
+- Integration counts that aren't real.
+
+Sample data must be labelled as sample.

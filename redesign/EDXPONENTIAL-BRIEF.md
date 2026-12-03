@@ -65,5 +65,18 @@ Web: "Live now, start free". iOS and Android: "Joining soon". Elsewhere the site
 ## Never publish unless proven
 User counts, school counts, "workflows run", partner or university names, SOC 2, PCI, FERPA "compliant", integration counts, testimonials. Every one of these currently appears somewhere without evidence.
 
-## Open questions for the owner
-See the end of `RED-TEAM-REVIEW-V2.md`.
+## Owner decisions (2026-12-03)
+- The live site is the **Lovable** project (ID `189935c5-29ad-4f81-b965-e51fd18f61b7`). The Base44 repo is not live.
+- **All 19 products are live.** The status line is "Works in any browser; native apps in development."
+- No founder faces or bios on the site.
+- **Founding 500:** 40% off for life, either the first 500 paid members or until March 31, 2027, whichever comes first. Founding prices are $17 / $59 / $119 / $299, against list prices of $29 / $99 / $199 / $499. Founding members also get a 30-day money-back guarantee, the Founders' Circle, a badge and a roadmap vote. The founding discount does not stack with the annual discount. Stripe coupon `FOUNDING40`.
+- Legal pages (Terms, Privacy, Refunds) are drafted client-ready in `redesign/legal/`, effective December 3, 2026. The owner will revise them later.
+- 90-second demo: `redesign/demo/`.
+- Build spec for the live site: `redesign/LOVABLE-BUILD-PROMPT.md`.
+
+## Open items
+- Give access to the Lovable project, then send the build prompt.
+- Record the voiceover for the demo.
+- Verify governing law and arbitration, and create the support@, privacy@, legal@ and security@ mailboxes.
+- Make the GitHub repo private.
+- Add real proof (testimonials, named schools) when available.
