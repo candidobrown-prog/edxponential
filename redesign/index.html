@@ -212,6 +212,51 @@ summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:28px;c
 details[open] summary::after{content:"−"}
 details p{padding:0 0 18px;color:var(--soft);max-width:44em}
 /* final */
+
+/* guided demo: the product palette, fictional school */
+.demo{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:28px}
+.dtabs{display:flex;flex-wrap:wrap;gap:8px}
+.dtabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.dtabs button[aria-selected=true]{background:var(--blk);border-color:var(--blk);color:#fff}
+.dapp{display:grid;grid-template-columns:200px minmax(0,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);box-shadow:0 18px 40px -28px rgba(23,33,43,.45)}
+.dside{background:#343a40;color:#d9dee5;padding:18px 14px;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.dside b{color:#fff;font-size:16px;margin-bottom:10px}.dside b i{font-style:normal;color:#f47721}
+.dside span{padding:8px 10px;border-radius:8px}.dside span.on{background:#f47721;color:#17212b;font-weight:700}
+.dside small{margin-top:auto;font-size:12px;color:#b8bfca}
+.dmain{padding:clamp(16px,2.6vw,28px);display:grid;gap:16px;align-content:start}
+.dhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.dhead h3{font-size:22px}.dhead span{font-size:13px;color:var(--soft)}
+.dsteps{display:flex;gap:6px;flex-wrap:wrap;font-size:13px;color:var(--soft);list-style:none;margin:0;padding:0}
+.dsteps li{padding:4px 10px;border-radius:999px;border:1px solid var(--line)}
+.dsteps li.done{background:#e8f5ee;border-color:#bfe3cd;color:#0f5f3a}.dsteps li.now{border-color:#f47721;color:var(--ink);font-weight:700}
+.dcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.dcard{border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--bg)}
+.dcard small{display:block;color:var(--soft);font-size:13px}.dcard b{font-size:26px;display:block;margin:2px 0}
+.dcard em{font-style:normal;font-size:13px;font-weight:700}.up{color:#0f7a4a}.down{color:#b42318}
+.dcard.flag{border-color:#f47721;box-shadow:inset 4px 0 0 #f47721}
+.dpanel{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--bg);display:grid;gap:12px}
+.dpanel p{margin:0}
+.dbars{display:grid;gap:8px}
+.dbar{display:grid;grid-template-columns:7em minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:14px}
+.dbar div{height:12px;border-radius:6px;background:#e3e7ec;overflow:hidden}.dbar div i{display:block;height:100%;background:#8a93a3}
+.dbar.hot div i{background:#f47721}.dbar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.dopts{display:flex;flex-wrap:wrap;gap:8px}
+.dopts button,.dact{min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--ink);font:700 15px Arial,sans-serif;cursor:pointer}
+.dopts button[aria-pressed=true]{border-color:#f47721;background:#fff3ea}
+.dact.go{background:#f47721;border-color:#f47721;color:#17212b}
+.dact:disabled{opacity:.45;cursor:not-allowed}
+.drow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.dnote{font-size:13px;color:var(--soft)}
+.dok{border:1px solid #bfe3cd;background:#f0faf4;border-radius:12px;padding:14px 16px;display:grid;gap:6px;color:#17212b}
+.dok b{color:#0f5f3a}
+.dok dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:0;font-size:14px}.dok dt{color:#667085}.dok dd{margin:0;font-weight:700}
+.dquote{border-left:4px solid #8a93a3;padding:6px 12px;color:var(--ink);font-size:15px;background:var(--panel)}
+.dreview{border:1.5px dashed #f47721;border-radius:12px;padding:12px 14px;display:grid;gap:8px}
+.dfoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;font-size:13px;color:var(--soft)}
+.dlink{background:none;border:0;color:var(--ink);text-decoration:underline;font:700 14px Arial,sans-serif;cursor:pointer;min-height:44px;padding:0 4px}
+.dwin{display:flex;gap:12px;flex-wrap:wrap;align-items:center;border-top:1px solid var(--line);padding-top:14px}
+.dwin p{margin:0;font-weight:700;flex:1 1 260px}
+@media(max-width:760px){.dapp{grid-template-columns:minmax(0,1fr)}.dside{flex-direction:row;flex-wrap:wrap;align-items:center}.dside b{margin:0 8px 0 0}.dside small{display:none}}
 .meet{display:flex;gap:clamp(16px,3vw,32px);align-items:flex-end}
 .meet img{height:clamp(180px,22vw,280px);width:auto;flex:none;filter:drop-shadow(0 12px 18px rgba(23,33,43,.18))}
 .final .duo{position:absolute;right:max(4vw,16px);bottom:0;display:flex;align-items:flex-end;gap:4px;z-index:1;pointer-events:none}
@@ -264,6 +309,7 @@ footer a:hover{color:#fff;text-decoration:underline}
     <nav class="links" aria-label="Main">
       <a href="#tax">Tab Tax</a>
       <a href="#platform">Platform</a>
+      <a href="#demo">Demo</a>
       <a href="#coaching">Coaching</a>
       <a href="#pricing">Pricing</a>
       <a href="https://edxponential.org/login">Log in</a>
@@ -443,6 +489,26 @@ footer a:hover{color:#fff;text-decoration:underline}
       <div><b>Tell us the problem</b>Your context and goals, in a few lines.</div>
       <div><b>Get a shortlist of three</b>EdVisors whose lived experience fits.</div>
       <div><b>Free intro call</b>Pick the one who clicks. Continue at your pace.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper" id="demo">
+  <div class="wrap">
+    <p class="kick">No login. No sales call. A fictional school.</p>
+    <h2>Try a real school workflow.</h2>
+    <p class="lead">Pick a role, open the evidence, choose the next step and watch the record update. Eddy spots it. You decide who moves it forward.</p>
+    <div class="demo">
+      <div class="dtabs" role="tablist" aria-label="Demo role">
+        <button role="tab" id="dt-principal" aria-selected="true" aria-controls="dapp" data-path="principal">Principal</button>
+        <button role="tab" id="dt-coach" aria-selected="false" aria-controls="dapp" data-path="coach">Instructional coach</button>
+        <button role="tab" id="dt-district" aria-selected="false" aria-controls="dapp" data-path="district">District leader</button>
+      </div>
+      <div class="dapp" id="dapp" role="tabpanel" aria-live="polite">
+        <div class="dside" id="dside"></div>
+        <div class="dmain" id="dmain"></div>
+      </div>
+      <p class="dnote">Sample school, people and numbers. Nothing here is real student data, and nothing you click leaves this page.</p>
     </div>
   </div>
 </section>
@@ -679,5 +745,71 @@ document.querySelectorAll('.filt .chip').forEach(b=>b.addEventListener('click',(
 caps('all');
 }
 </script>
+<script>{
+const $d=id=>document.getElementById(id),esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ev=(n,p)=>{try{window.dataLayer=window.dataLayer||[];window.dataLayer.push(Object.assign({event:n},p||{}))}catch(e){}};
+const P={
+ principal:{side:['Overview','Attendance','Instruction','Family follow-up','Reports'],on:1,view:'Principal view',school:'Pine Valley Middle · Week 8',
+  steps:['Spot the change','Check the evidence','Assign a follow-up','See it move']},
+ coach:{side:['Today','Observations','Coaching cycles','Schedule','Resources'],on:1,view:'Coach view',school:'Pine Valley Middle · Grade 4',
+  steps:['Open the observation','Pick a next step','Review Eddy’s draft','Schedule the follow-up']},
+ district:{side:['Network','Schools','Math','Attendance','Reports'],on:2,view:'District view',school:'Riverbend District (sample) · 3 schools',
+  steps:['Compare schools','Check the definition','Open school context','Flag for follow-up']}};
+let path='principal',st={};
+const reset=()=>{st={done:false,step:0,owner:'',due:'',move:'',approved:false,def:false,school:'',flag:false}};
+const stepper=()=>`<ol class="dsteps">${P[path].steps.map((t,i)=>`<li class="${st.done||i<st.step?'done':i===st.step?'now':''}">${i+1}. ${t}</li>`).join('')}</ol>`;
+const win=(msg,pilot)=>`<div class="dwin"><p>${msg}</p><a class="btn or" href="#pricing" data-ev="demo_trial">Start your free trial</a>${pilot?'<a class="dlink" href="https://edxponential.org/enterprise" data-ev="demo_pilot">Talk to us about a district pilot</a>':''}</div>`;
+const V={
+ principal(){let h=`<div class="dcards">
+  <div class="dcard"><small>Attendance, school</small><b>94.2%</b><em class="up">↑ 0.6 pts</em></div>
+  <div class="dcard flag"><small>Attendance, Grade 6</small><b>88.1%</b><em class="down">↓ 3.4 pts this month</em></div>
+  <div class="dcard"><small>Family check-ins</small><b>86%</b><em class="up">On pace</em></div></div>`;
+  if(st.step===0)h+=`<div class="dpanel"><p><b>Eddy:</b> Grade 6 attendance has dropped four weeks running. Want to see why?</p><div class="drow"><button class="dact go" data-a="p-open">Open Grade 6 attendance</button></div></div>`;
+  if(st.step>=1)h+=`<div class="dpanel"><p><b>Grade 6 attendance, last 4 weeks</b> <span class="dnote">· Timeframe: Sept 30 – Oct 25 · Source: daily attendance</span></p>
+   <div class="dbars">${[['Week 5',92.9],['Week 6',91.4],['Week 7',89.6],['Week 8',88.1]].map(([w,v],i)=>`<div class="dbar ${i===3?'hot':''}"><span>${w}</span><div><i style="width:${(v-80)*5}%"></i></div><span>${v}%</span></div>`).join('')}</div>
+   <p class="dnote">Context: 61% of the missed days are Mondays, and 9 students account for half of them.</p>
+   ${st.step===1?'<div class="drow"><button class="dact go" data-a="p-next">Assign a follow-up</button></div>':''}</div>`;
+  if(st.step===2)h+=`<div class="dpanel"><p><b>Who owns it?</b></p><div class="dopts">${['Ms. Rivera, AP','Mr. Okoro, counselor','Attendance team'].map(o=>`<button data-a="p-owner" data-v="${esc(o)}" aria-pressed="${st.owner===o}">${o}</button>`).join('')}</div>
+   <p><b>Due</b></p><div class="dopts">${['Friday','Next Wednesday'].map(o=>`<button data-a="p-due" data-v="${o}" aria-pressed="${st.due===o}">${o}</button>`).join('')}</div>
+   <div class="drow"><button class="dact go" data-a="p-assign" ${st.owner&&st.due?'':'disabled'}>Assign follow-up</button><span class="dnote">Eddy will draft the family message. Nothing is sent until a person approves it.</span></div></div>`;
+  if(st.step>=3)h+=`<div class="dok" role="status"><b>✓ Follow-up assigned</b><dl><dt>Item</dt><dd>Grade 6 Monday attendance</dd><dt>Owner</dt><dd>${esc(st.owner)}</dd><dt>Due</dt><dd>${st.due}</dd><dt>Status</dt><dd>Assigned · family message drafted, waiting for approval</dd></dl><div class="drow"><button class="dlink" data-a="p-undo">Undo</button></div></div>`+win('That’s the loop: spot it, assign it, check back.');
+  return h},
+ coach(){let h=`<div class="dpanel"><p><b>Observation · Ms. Alvarez, Grade 4 reading · Tue 9:10</b></p>
+   <div class="dquote">“Students answered recall questions quickly. When asked ‘why do you think the character changed?’, 3 of 24 responded before the teacher answered.”</div>
+   <p class="dnote">Evidence logged by the coach. Cycle 2 of 4.</p>
+   ${st.step===0?'<div class="drow"><button class="dact go" data-a="c-next">Choose a next step</button></div>':''}</div>`;
+  if(st.step>=1)h+=`<div class="dpanel"><p><b>Coaching next step</b></p><div class="dopts">${['Model a think-aloud','Co-plan higher-order questions','Video self-review'].map(o=>`<button data-a="c-move" data-v="${o}" aria-pressed="${st.move===o}" ${st.step>1?'disabled':''}>${o}</button>`).join('')}</div>
+   ${st.step===1?`<div class="drow"><button class="dact go" data-a="c-draft" ${st.move?'':'disabled'}>Have Eddy draft the feedback</button></div>`:''}</div>`;
+  if(st.step>=2)h+=`<div class="dreview"><p><b>Eddy’s draft · needs your review</b></p><p>“Your recall questions moved fast and kept everyone engaged. Next, let’s ${esc(st.move.toLowerCase())} so more students answer the ‘why’ questions. Wait time could be your quick win.”</p>
+   ${st.step===2?'<div class="drow"><button class="dact go" data-a="c-approve">Approve and schedule</button><span class="dnote">Human review point: the coach edits or approves before anything is shared.</span></div>':''}</div>`;
+  if(st.step>=3)h+=`<div class="dok" role="status"><b>✓ Feedback approved and follow-up scheduled</b><dl><dt>Next step</dt><dd>${esc(st.move)}</dd><dt>Debrief</dt><dd>Thursday 2:15 with Ms. Alvarez</dd><dt>Revisit</dt><dd>Next Tuesday, same block</dd><dt>Status</dt><dd>Cycle 2 of 4 · on track</dd></dl><div class="drow"><button class="dlink" data-a="c-undo">Undo</button></div></div>`+win('Observation to feedback to follow-up, without losing the thread.');
+  return h},
+ district(){const S=[['Pine Valley Middle',72],['Cedar Ridge Middle',64],['Lakeside Middle',81]];
+  let h=`<div class="dpanel"><p><b>Students on track in math</b> <span class="dnote">· Fall benchmark · Grades 6–8</span></p>
+   <div class="dbars">${S.map(([n,v])=>`<div class="dbar ${n===st.school?'hot':''}"><span>${n.replace(' Middle','')}</span><div><i style="width:${v}%"></i></div><span>${v}%</span></div>`).join('')}</div>
+   <div class="drow"><button class="dlink" data-a="d-def" aria-expanded="${st.def}">${st.def?'Hide':'Show'} the definition</button></div>
+   ${st.def?'<p class="dnote"><b>Definition:</b> share of students scoring at or above the fall benchmark cut score. Same assessment, same window (Sept 9–27), all three schools.</p>':''}
+   ${st.step===0?'<div class="drow"><button class="dact go" data-a="d-next">Open school context</button></div>':''}</div>`;
+  if(st.step>=1)h+=`<div class="dpanel"><p><b>Which school do you want to look at?</b></p><div class="dopts">${S.map(([n])=>`<button data-a="d-school" data-v="${n}" aria-pressed="${st.school===n}" ${st.step>1?'disabled':''}>${n}</button>`).join('')}</div>
+   ${st.school?`<p class="dnote">Context visible to the district role: ${st.school==='Cedar Ridge Middle'?'Grade 7 is 9 points below the other grades; two math teachers are new this year.':st.school==='Lakeside Middle'?'Highest of the three; uses a common unit check every two weeks.':'Steady gains since week 3; Grade 6 attendance is down.'} Student-level records stay with the school.</p>`:''}
+   ${st.step===1?`<div class="drow"><button class="dact go" data-a="d-flag" ${st.school?'':'disabled'}>Flag for follow-up</button></div>`:''}</div>`;
+  if(st.step>=2)h+=`<div class="dok" role="status"><b>✓ Flagged for follow-up</b><dl><dt>School</dt><dd>${esc(st.school)}</dd><dt>Item</dt><dd>Math on-track rate, fall benchmark</dd><dt>Owner</dt><dd>Principal, with the district math lead</dd><dt>Check back</dt><dd>Next network meeting</dd></dl><div class="drow"><button class="dlink" data-a="d-undo">Undo</button></div></div>`+win('Same definition, school context, a clear owner.',true);
+  return h}};
+const render=()=>{const c=P[path];
+ $d('dside').innerHTML=`<b>Ed<i>X</i>ponential</b>${c.side.map((t,i)=>`<span class="${i===c.on?'on':''}">${t}</span>`).join('')}<small>${c.view}</small>`;
+ $d('dmain').innerHTML=`<div class="dhead"><h3>${path==='district'?'Network snapshot':path==='coach'?'Coaching':'School snapshot'}</h3><span>${c.school}</span></div>${stepper()}${V[path]()}<div class="dfoot"><span>Sample data</span><button class="dlink" data-a="reset">Reset this demo</button></div>`;
+ document.querySelectorAll('.dtabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.path===path))};
+const go=(p,push)=>{path=p;reset();render();ev('demo_start',{path:p});if(push&&history.replaceState)history.replaceState(null,'','#demo-'+p)};
+document.querySelector('.dtabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b)go(b.dataset.path,true)});
+document.querySelector('.dtabs').addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key))return;const k=Object.keys(P),i=(k.indexOf(path)+(e.key==='ArrowRight'?1:2))%3;go(k[i],true);$d('dt-'+k[i]).focus()});
+$d('dmain').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b){const l=e.target.closest('[data-ev]');if(l)ev(l.dataset.ev,{path});return}
+ const a=b.dataset.a,v=b.dataset.v;
+ const A={reset,'p-open':()=>st.step=1,'p-next':()=>st.step=2,'p-owner':()=>st.owner=v,'p-due':()=>st.due=v,'p-assign':()=>{st.step=3;st.done=true},'p-undo':()=>{st.step=2;st.done=false},
+  'c-next':()=>st.step=1,'c-move':()=>st.move=v,'c-draft':()=>st.step=2,'c-approve':()=>{st.step=3;st.done=true},'c-undo':()=>{st.step=2;st.done=false},
+  'd-def':()=>st.def=!st.def,'d-next':()=>st.step=1,'d-school':()=>st.school=v,'d-flag':()=>{st.step=2;st.done=true},'d-undo':()=>{st.step=1;st.done=false}};
+ if(A[a]){A[a]();render();if(/assign|approve|flag/.test(a))ev('demo_complete',{path});const f=$d('dmain').querySelector('.dact.go:not([disabled]),.dok');if(f&&f.focus&&a!=='reset'){f.setAttribute('tabindex','-1');f.focus({preventScroll:true})}}});
+const fromHash=()=>{const m=/^#demo-(principal|coach|district)$/.exec(location.hash);if(m){go(m[1]);$d('demo').scrollIntoView()}};
+reset();render();fromHash();addEventListener('hashchange',fromHash);
+}</script>
 </body>
 </html>

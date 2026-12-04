@@ -16,7 +16,7 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 - Working branch: `claude/awesome-knuth-fz2n5i`.
 
 ## Approved deliverables (in `redesign/`)
-- `index.html`: the approved v2 homepage (hero tab-fold, role preview, Tab Tax ROI calculator, 19 products by job, coaching, Founding 500 pricing with countdown, FAQ, legal links). Artifact: https://claude.ai/artifact/McV5uiwHwfS3eTnMEZprhF
+- `index.html`: the approved v2 homepage (hero tab-fold, role preview, Tab Tax ROI calculator, 19 products by job, coaching, Founding 500 pricing with countdown, FAQ, legal links), plus (Dec 4) a **3-path guided demo** (#demo, before pricing): Principal, Instructional coach, District leader, fictional data labelled sample, undo/reset, deep links #demo-principal / #demo-coach / #demo-district, ends in "Start your free trial" (district also links to a district pilot). Artifact: https://claude.ai/artifact/McV5uiwHwfS3eTnMEZprhF
 - `legal/terms.md`, `legal/privacy.md`, `legal/refunds.md` (+ `legal/index.html`): client-ready drafts, effective Dec 3, 2026. Artifact: https://claude.ai/artifact/5EBZ3rFc3PaYc189NErfYY
 - `demo/edxponential-demo-90s.mp4` (1080p, captions burned in, silent) and `demo/edxponential-demo-90s-vo.mp4` (with voices). Also `demo/demo.html` (frame-accurate source) and `demo/SCRIPT.md` (script, rebuild steps, ad cut-downs).
 - **Demo characters: Eddy (the man) and Edith (the woman)** (`man.png`, `woman.png`), cut from the owner's doodle with the "strike" marks behind their heads removed. They take turns, one line each, with mouths synced to `amp.js`. Eddy says lines 1, 3, 5, 7 and 9; Edith says lines 2, 4, 6 and 8.

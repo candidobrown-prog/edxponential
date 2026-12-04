@@ -76,7 +76,9 @@ User counts, school counts, "workflows run", partner or university names, SOC 2,
 
 ## Open items
 - Give access to the Lovable project, then send the build prompt.
-- Voiceover recorded (Piper, Dec 4, 2026). Replace it with a human voice later if you want.
+- Voiceover: the Piper voices are placeholders only. The owner records Eddy's and Edith's lines (`demo/RECORDING-SHEET.md`); Edith's are converted with ElevenLabs Voice Changer.
+- Descriptions and pricing for EdXponential Plus and EdXponential Academy.
+- Guided 3-path demo built on the homepage (Dec 4, 2026). Still to build: the district trust and pilot page and the claims register.
 - Create the support@, privacy@, legal@ and security@ mailboxes. (Delaware law and the arbitration clause were confirmed on Dec 4, 2026.)
 - Make the GitHub repo private.
 - Add real proof (testimonials, named schools) when available.
