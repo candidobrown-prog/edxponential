@@ -4,7 +4,7 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 
 ## Brand (non-negotiable)
 - Spelling is **EdXponential**: capital E, capital X. Never "edXponential". URLs and domains stay lowercase.
-- Wordmark: "Ed" + an orange skewed X (#FF5A1F, skewX(-8deg), 1.3em) + "ponential", in Outfit 800. Text in Inter.
+- Wordmark: "Ed" + an orange skewed X (#F47721, skewX(-8deg), 1.3em) + "ponential", in Outfit 800. Text in Inter.
 - **Palette (owner decision, Dec 4, 2026): the brand kit's "Product and demo" gray-and-orange palette, for BOTH the website and the product demo.** Graphite #343A40 (structure, dark bands, nav), Orange #F47721 (the only primary-action and follow-up colour), Canvas #F1F3F5 (page and panel background), White #FFFFFF (cards), Text #17212B, Muted #667085, Border #D9DEE5. Use dark text on orange fills where white fails contrast. **Do NOT use the kit's marketing palette** (Ink Navy, Harbor Blue, Signal Yellow, Paper, Mist, Slate): no blue or yellow. This replaces the earlier black #0B0B0C / orange #FF5A1F / grey #F4F4F5 values. The approved v2 page and the demo video still use the old values until they are updated.
 - Tagline: "Learn. Lead. Transform." Hook: **"Twenty tabs. One X."** Assistant: **Eddy**, your AI chief of staff ("Eddy drafts. You decide.").
 - Goal of the website: **convert visitors into paying buyers.** One primary CTA: "Start free trial" / "Claim founding pricing".
