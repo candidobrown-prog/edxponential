@@ -22,6 +22,7 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 - `LOVABLE-BUILD-PROMPT.md`: the full build spec for the live site.
 
 ## Decisions the owner has made
+- **The owner loves the approved v2 design (Dec 4, 2026).** Keep it as is. Don't change the palette (no blue or yellow) unless the owner asks again.
 - All 19 products are **live**. Remove "waitlist" and "invite-only" everywhere.
 - **No founder faces or bios** on the site.
 - **Founding 500 offer (approved):** 40% off for life for the first 500 paid members or until **March 31, 2027 (11:59 PM ET)**, whichever comes first. Founding prices: Potentialx $17 (list $29), Prinxipals $59 ($99), Founderx Sphere $119 ($199), Executive Entourage $299 ($499). Includes a 30-day money-back guarantee on the first charge, the Founders' Circle (monthly live sessions), a founding badge and a roadmap vote. It does not stack with the 20% annual discount. It is lost on cancellation or a lapse of more than 30 days. Stripe coupon `FOUNDING40` (forever, max 500). Never show a seats-left number that doesn't come from the database.
