@@ -17,7 +17,7 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 ## Approved deliverables (in `redesign/`)
 - `index.html`: the approved v2 homepage (hero tab-fold, role preview, Tab Tax ROI calculator, 19 products by job, coaching, Founding 500 pricing with countdown, FAQ, legal links). Artifact: https://claude.ai/artifact/McV5uiwHwfS3eTnMEZprhF
 - `legal/terms.md`, `legal/privacy.md`, `legal/refunds.md` (+ `legal/index.html`): client-ready drafts, effective Dec 3, 2026. Artifact: https://claude.ai/artifact/5EBZ3rFc3PaYc189NErfYY
-- `demo/edxponential-demo-90s.mp4` (1080p, captions burned in), `demo/demo.html` (frame-accurate source), `demo/SCRIPT.md` (VO script and ad cut-downs).
+- `demo/edxponential-demo-90s.mp4` (1080p, captions burned in, silent), `demo/edxponential-demo-90s-vo.mp4` (with voiceover: Piper lessac; alt cut with Piper ryan in `-vo-alt.mp4`), `demo/demo.html` (frame-accurate source), `demo/SCRIPT.md` (VO script and ad cut-downs).
 - `RED-TEAM-REVIEW.md`, `RED-TEAM-REVIEW-V2.md`: findings and fix order.
 - `LOVABLE-BUILD-PROMPT.md`: the full build spec for the live site.
 

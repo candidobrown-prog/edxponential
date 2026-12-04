@@ -20,6 +20,13 @@ Rebuild the video from `demo.html`, which is frame-accurate and renders through 
 
 **Compliance notes:** all people, schools and numbers in the video are sample data, and a "Sample data for illustration" label shows throughout the product scenes. The EdVisor cards are illustrative profiles. Swap in real EdVisors, with their permission, before running the video as paid advertising.
 
+## Voiceover (recorded Dec 4, 2026)
+- `edxponential-demo-90s-vo.mp4`: the main cut, voiced with Piper `en_US-lessac-high`.
+- `edxponential-demo-90s-vo-alt.mp4`: an alternative cut with the male voice Piper `en_US-ryan-high`.
+- Every line starts about 0.6 s after its scene begins and ends before the scene changes. Audio is normalised to -16 LUFS. EdXponential is spoken as "Ed-exponential".
+- To rebuild: `pip install piper-tts`, then `python3 -m piper.download_voices en_US-lessac-high`, then `python3 vo/vo.py en_US-lessac-high <out>`, then `bash vo/mix.sh <out> <file.mp4>`. Put the voices in a `voices/` folder next to `vo.py`.
+- The silent `edxponential-demo-90s.mp4` is kept for autoplay on the site and in social feeds.
+
 ## Cut-downs for ads
 - **15 s:** 0:00–0:08 (chaos) + 0:08–0:12 (X) + 1:24–1:30 (offer).
 - **30 s:** chaos, X, Eddy drafts (0:27–0:38), offer.
