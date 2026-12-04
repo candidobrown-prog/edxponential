@@ -19,7 +19,7 @@ Owner decisions for this review: **the spelling stays EdXponential**, and **Foun
 |---|---|---|---|
 | 1 | "EdXpotential" 13 times, including "update **every** public-facing wordmark, title, metadata, alt text, footer and share card to EdXpotential". | **EdXponential** (edxponential.org). | Replace every instance. The kit even contradicts itself: its own dashboard image says "EdXponential". A builder following this line literally would rename the live site. |
 | 2 | Primary actions are "Try the demo" and "Talk about a pilot". "Enable a purchasing action only when an approved offer, pricing, billing and fulfillment are ready." | The goal is paying buyers. The Founding 500 offer is **approved**, Stripe coupon `FOUNDING40`, 7-day trial. | Primary: "Start free trial" / "Claim founding pricing". Make "Try the demo" the supporting step before the trial. Make "Talk about a district pilot" the secondary path for schools and districts only. Keep the pricing section. |
-| 3 | Ink Navy, Harbor Blue, Signal Yellow, Arial. The hero mockup has a **blue** primary button and a yellow underline. | Black #0B0B0C, orange #FF5A1F as the **only** primary-action colour, Outfit + Inter. "No blue or yellow" (Dec 4). | **Owner to decide.** Recommendation: keep black + orange. The kit's own "product and demo" palette (graphite plus orange #F47721) is already close to ours, so it can stay inside product screens. |
+| 3 | Ink Navy, Harbor Blue, Signal Yellow, Arial. The hero mockup has a **blue** primary button and a yellow underline. | Black #0B0B0C, orange #FF5A1F as the **only** primary-action colour, Outfit + Inter. "No blue or yellow" (Dec 4). | **Resolved:** use the kit's gray-and-orange "Product and demo" palette on both the site and the demo, and never the navy, blue and yellow marketing palette. |
 | 4 | Products: 8 "areas" plus **"EdXpotential Plus"** and **"EdXpotential Academy"**. | 19 live products by job (Lead, Teach, Build, Run, Grow, Connect), all live. | Plus and Academy don't exist in any brief or app. Drop them or confirm them. Map the 8 areas onto the real 19 products (table below). |
 | 5 | The audience is school and district teams only (principals, superintendents, coaches, teachers, operations, procurement). | Also founders, EdVisors, board members, coaches buying for themselves, and executives, each with their own paid tier. | Keep district roles as one path. Add founders, EdVisors and Boarderx back, or the Founderx Sphere, EdVisors and Boarderx tiers lose their audience. |
 
@@ -76,7 +76,7 @@ Owner decisions for this review: **the spelling stays EdXponential**, and **Foun
 3. Write a corrected master prompt with EdXponential spelling, the Founding 500 offer as the primary conversion, the real product map, the cleaned character art and the "never publish" list. Then fold it into `LOVABLE-BUILD-PROMPT.md`.
 
 ## Questions for the owner
-1. **Colours:** keep black + orange (recommended), or switch the marketing site to the kit's navy, blue and yellow?
+1. ~~Colours~~ **Resolved (Dec 4):** the website and the demo both use the kit's gray-and-orange "Product and demo" palette (Graphite #343A40, Orange #F47721, Canvas #F1F3F5, White, Text #17212B, Muted #667085, Border #D9DEE5). The navy, blue and yellow marketing palette is not used.
 2. **Eddy's name:** is the man character Eddy the AI, personified?
 3. **Plus and Academy:** real products, or remove them?
 4. **The BetterEd School Improvement methodology and the eight laptop mockups:** can you send them?
