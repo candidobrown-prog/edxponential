@@ -77,6 +77,7 @@ Owner decisions for this review: **the spelling stays EdXponential**, and **Foun
 
 ## Questions for the owner
 1. ~~Colours~~ **Resolved (Dec 4):** the website and the demo both use the kit's gray-and-orange "Product and demo" palette (Graphite #343A40, Orange #F47721, Canvas #F1F3F5, White, Text #17212B, Muted #667085, Border #D9DEE5). The navy, blue and yellow marketing palette is not used.
-2. **Eddy's name:** is the man character Eddy the AI, personified?
-3. **Plus and Academy:** real products, or remove them?
-4. **The BetterEd School Improvement methodology and the eight laptop mockups:** can you send them?
+2. ~~Eddy's name~~ **Resolved:** the man character is Eddy, the AI chief of staff in person.
+3. ~~Plus and Academy~~ **Resolved:** real products, named EdXponential Plus and EdXponential Academy. Their descriptions are still needed.
+4. **The BetterEd School Improvement methodology** is still needed. The eight laptop mockups are skipped for now.
+5. **Font resolved:** Arial throughout.
