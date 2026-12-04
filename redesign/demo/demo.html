@@ -73,6 +73,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#0b0b0c;font-fam
 <body>
 <!-- S1: tab chaos -->
 <div class="scene dark" id="s1">
+  <img class="duo" id="duo1" src="doodles.png" alt="" style="left:960px;bottom:188px;height:480px;z-index:5">
   <div class="clock">Sunday, 9:47 PM</div>
   <div class="win" id="w1" style="left:160px;top:170px;width:1600px;height:760px">
     <div class="bar"><div class="dots"><i></i><i></i><i></i></div><div id="tabs1" style="display:flex"></div></div>
@@ -156,6 +157,7 @@ html,body{width:1920px;height:1080px;overflow:hidden;background:#0b0b0c;font-fam
 </div>
 <!-- S8: EdVisors -->
 <div class="scene" id="s8" style="background:#ff5a1f">
+  <img class="duo" id="duo8" src="doodles.png" alt="" style="left:1592px;height:500px;z-index:5">
   <div style="position:absolute;left:120px;top:100px;right:120px">
     <div class="h" style="color:#140600">Stuck? Get three EdVisors who've done the job.</div>
     <div style="display:flex;gap:40px;margin-top:70px" id="adv8">
@@ -252,9 +254,15 @@ window.render=t=>{
   // s2
   const xk=E(seg(t,8.6,10.2));$('bx').style.transform=`translate(-50%,-50%) skewX(-8deg) scale(${.2+xk*.8})`;$('bx').style.opacity=xk*(1-E(seg(t,10.6,11.4))*.85);
   vis($('wd'),E(seg(t,10.6,11.4)),(1-E(seg(t,10.6,11.4)))*30);vis($('tg'),E(seg(t,11.6,12.4)),(1-E(seg(t,11.6,12.4)))*30);
-  // doodles
-  const pop=(el,a)=>{const k=C((t-a)/.7);const o=k<1?1+Math.sin(k*Math.PI)*.12*(1-k):1;const bob=Math.sin((t-a)*2.2)*6*C(k*2);el.style.opacity=C(k*3);el.style.transform=`translateY(${(1-E(k))*260-bob}px) scale(${.85+.15*E(k)}) scaleY(${o})`};
-  pop($('duo2'),11.8);pop($('duo9'),82.6);
+  // doodles: hop in, then bob and sway to a beat. mode 'stress' = jittery shake while the tabs pile up.
+  const duo=(el,a,b,mode)=>{if(t<a-.1||t>b+.5){el.style.opacity=0;return}
+    const k=C((t-a)/.7),land=E(k),squash=k<1?1+Math.sin(k*Math.PI)*.12*(1-k):1,u=t-a;
+    let bob=Math.abs(Math.sin(u*Math.PI*1.6))*14*C(k*2),rot=Math.sin(u*Math.PI*.8)*3*C(k*2);
+    if(mode==='stress'){const s2=C((t-2)/5);bob=Math.abs(Math.sin(u*Math.PI*5))*6;rot=Math.sin(u*31)*(1+s2*2.5)}
+    if(mode==='wave'){rot=-2+Math.sin(u*Math.PI*1.2)*4}
+    const out=C((b-t)/.35);el.style.opacity=C(k*3)*out;
+    el.style.transform=`translateY(${(1-land)*260-bob+(1-out)*120}px) rotate(${rot}deg) scale(${.85+.15*land}) scaleY(${squash})`};
+  duo($('duo1'),1.2,7.9,'stress');duo($('duo2'),11.8,15.2);duo($('duo8'),73.6,80.2,'wave');duo($('duo9'),82.6,90.5);
   // s3
   const on3=t>16.6;$('cpr').classList.toggle('on',on3);
   vis($('onb'),1-E(seg(t,17.6,18.2)),-E(seg(t,17.6,18.2))*40);
