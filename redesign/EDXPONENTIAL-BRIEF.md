@@ -77,6 +77,6 @@ User counts, school counts, "workflows run", partner or university names, SOC 2,
 ## Open items
 - Give access to the Lovable project, then send the build prompt.
 - Record the voiceover for the demo.
-- Verify governing law and arbitration, and create the support@, privacy@, legal@ and security@ mailboxes.
+- Create the support@, privacy@, legal@ and security@ mailboxes. (Delaware law and the arbitration clause were confirmed on Dec 4, 2026.)
 - Make the GitHub repo private.
 - Add real proof (testimonials, named schools) when available.

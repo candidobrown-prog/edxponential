@@ -27,7 +27,7 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 - **No founder faces or bios** on the site.
 - **Founding 500 offer (approved):** 40% off for life for the first 500 paid members or until **March 31, 2027 (11:59 PM ET)**, whichever comes first. Founding prices: Potentialx $17 (list $29), Prinxipals $59 ($99), Founderx Sphere $119 ($199), Executive Entourage $299 ($499). Includes a 30-day money-back guarantee on the first charge, the Founders' Circle (monthly live sessions), a founding badge and a roadmap vote. It does not stack with the 20% annual discount. It is lost on cancellation or a lapse of more than 30 days. Stripe coupon `FOUNDING40` (forever, max 500). Never show a seats-left number that doesn't come from the database.
 - Standard terms: 7-day free trial on paid plans, cancel anytime, annual saves 20%, Eddy on every plan. EdVisors $129/mo (an advisor plan, not a leader tier). Boarderx by application. Enterprise by quote.
-- Legal drafts are to be **client-ready without lawyer review for now**; the owner will revise later. Owner to verify: governing law (drafted as Delaware), the arbitration clause, and the mailboxes support@ / privacy@ / legal@ / security@edxponential.org.
+- Legal drafts are to be **client-ready without lawyer review for now**; the owner will revise later. **Confirmed by the owner (Dec 4, 2026): Delaware governing law and the AAA arbitration clause with a 30-day opt-out.** Still to create: the mailboxes support@ / privacy@ / legal@ / security@edxponential.org.
 - Skip the Stripe webhook and paywall-bypass findings (the owner already knows about them).
 
 ## Never publish
