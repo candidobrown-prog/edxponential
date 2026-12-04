@@ -36,6 +36,8 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 - Legal drafts are to be **client-ready without lawyer review for now**; the owner will revise later. **Confirmed by the owner (Dec 4, 2026): Delaware governing law and the AAA arbitration clause with a 30-day opt-out.** Still to create: the mailboxes support@ / privacy@ / legal@ / security@edxponential.org.
 - Skip the Stripe webhook and paywall-bypass findings (the owner already knows about them).
 
+- **"EdXpotential" prompt and brand kit (received Dec 4, 2026; in `redesign/reference/`):** reviewed, not adopted. The review is `redesign/EDXPOTENTIAL-PROMPT-REVIEW.md`. Owner confirmed: the spelling stays **EdXponential**, and **Founding 500 + free trial stay the primary conversion**. Never send that prompt to a builder as written. Adopt from it: the 3-path guided demo, "Eddy spots it. Edith moves it forward.", the district trust and pilot page as a secondary path, the claims register, and the motion and access rules. Still open: colours (kit navy/blue/yellow vs locked black/orange; keep black/orange until the owner says otherwise), whether the man character is Eddy the AI personified, whether "Plus" and "Academy" are real products, and the missing BetterEd methodology and laptop mockups.
+
 ## Never publish
 - Fake partners or logos (KIPP, Harvard GSE and others).
 - Unproven stats (50k+, 320M+ and others).
