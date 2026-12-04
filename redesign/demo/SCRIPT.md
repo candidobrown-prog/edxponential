@@ -20,12 +20,12 @@ Rebuild the video from `demo.html`, which is frame-accurate and renders through 
 
 **Compliance notes:** all people, schools and numbers in the video are sample data, and a "Sample data for illustration" label shows throughout the product scenes. The EdVisor cards are illustrative profiles. Swap in real EdVisors, with their permission, before running the video as paid advertising.
 
-## Voiceover (recorded Dec 4, 2026)
-- `edxponential-demo-90s-vo.mp4`: the main cut, voiced with Piper `en_US-lessac-high`.
-- `edxponential-demo-90s-vo-alt.mp4`: an alternative cut with the male voice Piper `en_US-ryan-high`.
-- Every line starts about 0.6 s after its scene begins and ends before the scene changes. Audio is normalised to -16 LUFS. EdXponential is spoken as "Ed-exponential".
-- To rebuild: `pip install piper-tts`, then `python3 -m piper.download_voices en_US-lessac-high`, then `python3 vo/vo.py en_US-lessac-high <out>`, then `bash vo/mix.sh <out> <file.mp4>`. Put the voices in a `voices/` folder next to `vo.py`.
-- The silent `edxponential-demo-90s.mp4` is kept for autoplay on the site and in social feeds.
+## Talking doodles and voices (Dec 4, 2026)
+- Two doodle characters take turns, one per line, and only the speaker is on screen. The man (`man.png`) says lines 1, 3, 5, 7 and 9, and the woman (`woman.png`) says lines 2, 4, 6 and 8. Their mouths open and close with the voice track, using `amp.js`.
+- Chosen voices: **ElevenLabs Adam** for him and **Rachel** for her, with ElevenLabs Music as an upbeat, inspiring bed that drops when someone speaks. These are waiting on a working ElevenLabs API key.
+- `edxponential-demo-90s-vo.mp4` currently uses **placeholder** Piper voices: ryan for him and lessac for her.
+- To rebuild with new voices: put each speaker's clips in a folder as `l0.wav`–`l8.wav`, run `python3 vo/build_audio.py <man_dir> <woman_dir> voices.wav` (this rewrites `amp.js`), re-render the frames, then mux `voices.wav`. Line timing lives in `vo/lines.py`.
+- The silent `edxponential-demo-90s.mp4` stays as the autoplay version.
 
 ## Cut-downs for ads
 - **15 s:** 0:00–0:08 (chaos) + 0:08–0:12 (X) + 1:24–1:30 (offer).
