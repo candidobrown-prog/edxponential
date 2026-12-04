@@ -17,7 +17,10 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 ## Approved deliverables (in `redesign/`)
 - `index.html`: the approved v2 homepage (hero tab-fold, role preview, Tab Tax ROI calculator, 19 products by job, coaching, Founding 500 pricing with countdown, FAQ, legal links). Artifact: https://claude.ai/artifact/McV5uiwHwfS3eTnMEZprhF
 - `legal/terms.md`, `legal/privacy.md`, `legal/refunds.md` (+ `legal/index.html`): client-ready drafts, effective Dec 3, 2026. Artifact: https://claude.ai/artifact/5EBZ3rFc3PaYc189NErfYY
-- `demo/edxponential-demo-90s.mp4` (1080p, captions burned in, silent) and `demo/edxponential-demo-90s-vo.mp4` (with voices). Two doodle characters (`man.png`, `woman.png`) take turns speaking, one per line, with mouths synced to `amp.js`. Approved voices: ElevenLabs **Adam** (him) and **Rachel** (her), plus upbeat ElevenLabs Music that drops under the voices. Placeholder Piper voices are in use until the ElevenLabs key works. Also `demo/demo.html` (frame-accurate source), `demo/SCRIPT.md` (script, rebuild steps, ad cut-downs).
+- `demo/edxponential-demo-90s.mp4` (1080p, captions burned in, silent) and `demo/edxponential-demo-90s-vo.mp4` (with voices). Also `demo/demo.html` (frame-accurate source) and `demo/SCRIPT.md` (script, rebuild steps, ad cut-downs).
+- **Demo characters: Eddy (the man) and Edwina (the woman)** (`man.png`, `woman.png`), cut from the owner's doodle with the "strike" marks behind their heads removed. They take turns, one line each, with mouths synced to `amp.js`. Eddy says lines 1, 3, 5, 7 and 9; Edwina says lines 2, 4, 6 and 8.
+- **Voices (owner's decision, Dec 4, 2026):** Eddy = the owner's own recorded voice. Edwina = the owner's voice converted to a natural woman's voice (ElevenLabs Voice Changer). The robotic Piper voices are placeholders only; the owner dislikes them, so never ship them. Upbeat, inspiring ElevenLabs Music plays underneath and drops while someone speaks.
+- **Owner wants the characters fully animated** (moving arms, fluid, human-like), not just bouncing. That needs a rigged puppet. Recommended tool: Adobe Character Animator.
 - `RED-TEAM-REVIEW.md`, `RED-TEAM-REVIEW-V2.md`: findings and fix order.
 - `LOVABLE-BUILD-PROMPT.md`: the full build spec for the live site.
 
