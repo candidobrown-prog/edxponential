@@ -1,0 +1,36 @@
+; Cloudflare DNS import for edxponential.org (BIND format).
+; Cloudflare: Websites > edxponential.org > DNS > Records > Import and Export > Import.
+; Untick "Proxy imported DNS records" before importing (Lovable and Google need DNS-only).
+; Built Dec 15, 2026 from the live GoDaddy zone.
+$ORIGIN edxponential.org.
+$TTL 3600
+
+; --- Website. Step 1 keeps these pointing at Lovable so nothing changes when the
+; --- nameservers switch. Step 4 replaces @ and www with the Cloudflare Pages site.
+@        3600 IN A     185.158.133.1
+www      3600 IN A     185.158.133.1
+; The Lovable app moves here (step 3).
+app      3600 IN A     185.158.133.1
+_lovable 3600 IN TXT   "lovable_verify=9485659fa374ab2e48e34fcdfbbb62436c35e02db26a548cbc502e906df37458"
+_lovable 3600 IN TXT   "lovable_verify=6f401d24d5830a51914b05102708ae0d9a530396ff5c198c0576db0fbec51a49"
+
+; --- Google Workspace email (copied exactly; do not change)
+@        3600 IN MX 1  aspmx.l.google.com.
+@        3600 IN MX 5  alt1.aspmx.l.google.com.
+@        3600 IN MX 5  alt2.aspmx.l.google.com.
+@        3600 IN MX 10 alt3.aspmx.l.google.com.
+@        3600 IN MX 10 alt4.aspmx.l.google.com.
+@        3600 IN TXT   "google-site-verification=zaR-Y92CamWnJYL4aBfYyv_8EayOPIV5MSVZ221dK2M"
+; SPF: GoDaddy's macro record resolved to Google only, so it is written out directly.
+@        3600 IN TXT   "v=spf1 include:_spf.google.com ~all"
+; DMARC reports used to go to lovable.dev; now they come to us. Tighten to
+; p=quarantine once DKIM (google._domainkey) is published from Google Admin.
+_dmarc   3600 IN TXT   "v=DMARC1; p=none; rua=mailto:dmarc@edxponential.org; fo=1"
+
+; --- Only these certificate authorities may issue certificates for the domain
+; --- (Cloudflare and Lovable use Let's Encrypt, Google Trust Services, Sectigo, SSL.com).
+@        3600 IN CAA 0 issue "letsencrypt.org"
+@        3600 IN CAA 0 issue "pki.goog"
+@        3600 IN CAA 0 issue "sectigo.com"
+@        3600 IN CAA 0 issue "ssl.com"
+@        3600 IN CAA 0 iodef "mailto:security@edxponential.org"

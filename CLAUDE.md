@@ -11,7 +11,8 @@ Read this first in every session. The full source of truth is `redesign/EDXPONEN
 - Goal of the website: **convert visitors into paying buyers.** One primary CTA: "Start free trial" / "Claim founding pricing".
 
 ## Where things live
-- **Live site: edxponential.org, built on Lovable.** Project ID `189935c5-29ad-4f81-b965-e51fd18f61b7`. This project is NOT visible in the connected Lovable workspaces ("Candido's Lovable", "Marc-Yves' Lovable"). The owner must transfer it into "Candido's Lovable" or reconnect with the account that owns it. Then send `redesign/LOVABLE-BUILD-PROMPT.md` to it, with `redesign/index.html`, the demo MP4 and `redesign/legal/*.md` attached.
+- **Hosting decision (owner, Dec 15, 2026): edxponential.org moves OFF Lovable to Cloudflare** (DNS + Pages; domain stays registered at GoDaddy). Marketing site = `site/` (built by `redesign/tools/build_site.py`, edge worker with CSP/HSTS and app-route forwarding) on Cloudflare Pages project `edxponential`. The Lovable app moves to **app.edxponential.org**. Email stays Google Workspace. Runbook: `redesign/hosting/MIGRATION.md`; DNS import: `redesign/hosting/edxponential.org.zone`. Needs from owner: Cloudflare account + API token, GoDaddy nameserver switch, Lovable domain change, Supabase URL config.
+- **Current live site: edxponential.org, built on Lovable.** Project ID `189935c5-29ad-4f81-b965-e51fd18f61b7`. This project is NOT visible in the connected Lovable workspaces ("Candido's Lovable", "Marc-Yves' Lovable"). The owner must transfer it into "Candido's Lovable" or reconnect with the account that owns it. Then send `redesign/LOVABLE-BUILD-PROMPT.md` to it, with `redesign/index.html`, the demo MP4 and `redesign/legal/*.md` attached.
 - **This repo (Base44 app) is NOT live.** Treat it as reference only. It is a public GitHub repo; recommend making it private.
 - Working branch: `claude/awesome-knuth-fz2n5i`.
 
