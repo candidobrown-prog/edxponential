@@ -2,34 +2,147 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/login", "destination": "https://edxponential-platform.vercel.app/login", "permanent": false },
-    { "source": "/signin", "destination": "https://edxponential-platform.vercel.app/login", "permanent": false },
-    { "source": "/signup", "destination": "https://edxponential-platform.vercel.app/demo", "permanent": false },
-    { "source": "/demo", "destination": "https://edxponential-platform.vercel.app/demo", "permanent": false },
-    { "source": "/request-access", "destination": "https://calendly.com/bettered_solutions", "permanent": false },
-    { "source": "/contact", "destination": "https://calendly.com/bettered_solutions", "permanent": false },
-    { "source": "/pricing", "destination": "/#pilot", "permanent": false },
-    { "source": "/enterprise", "destination": "/#pilot", "permanent": false },
-    { "source": "/invest", "destination": "/#pilot", "permanent": false },
-    { "source": "/courses", "destination": "/#build", "permanent": false },
-    { "source": "/cohorts", "destination": "/#build", "permanent": false },
-    { "source": "/community", "destination": "/#build", "permanent": false },
-    { "source": "/communities", "destination": "/#build", "permanent": false },
-    { "source": "/coaching", "destination": "/#pilot", "permanent": false },
-    { "source": "/edvisors", "destination": "/#pilot", "permanent": false },
-    { "source": "/edvisor-application", "destination": "/#pilot", "permanent": false },
-    { "source": "/privacy", "destination": "/#trust", "permanent": false },
-    { "source": "/terms", "destination": "/#trust", "permanent": false },
-    { "source": "/refunds", "destination": "/#trust", "permanent": false },
-    { "source": "/support", "destination": "/#trust", "permanent": false }
+    {
+      "source": "/book",
+      "destination": "https://calendly.com/bettered_solutions",
+      "permanent": false
+    },
+    {
+      "source": "/request-access",
+      "destination": "/book",
+      "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/book",
+      "permanent": false
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-service",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/terms-of-use",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/login",
+      "destination": "https://edxponential-platform.vercel.app/login",
+      "permanent": false
+    },
+    {
+      "source": "/signin",
+      "destination": "https://edxponential-platform.vercel.app/login",
+      "permanent": false
+    },
+    {
+      "source": "/signup",
+      "destination": "https://edxponential-platform.vercel.app/demo",
+      "permanent": false
+    },
+    {
+      "source": "/demo",
+      "destination": "https://edxponential-platform.vercel.app/demo",
+      "permanent": false
+    },
+    {
+      "source": "/pricing",
+      "destination": "/#pilot",
+      "permanent": false
+    },
+    {
+      "source": "/enterprise",
+      "destination": "/#pilot",
+      "permanent": false
+    },
+    {
+      "source": "/invest",
+      "destination": "/#pilot",
+      "permanent": false
+    },
+    {
+      "source": "/courses",
+      "destination": "/#build",
+      "permanent": false
+    },
+    {
+      "source": "/cohorts",
+      "destination": "/#build",
+      "permanent": false
+    },
+    {
+      "source": "/community",
+      "destination": "/#build",
+      "permanent": false
+    },
+    {
+      "source": "/communities",
+      "destination": "/#build",
+      "permanent": false
+    },
+    {
+      "source": "/coaching",
+      "destination": "/#pilot",
+      "permanent": false
+    },
+    {
+      "source": "/edvisors",
+      "destination": "/#pilot",
+      "permanent": false
+    },
+    {
+      "source": "/edvisor-application",
+      "destination": "/#pilot",
+      "permanent": false
+    },
+    {
+      "source": "/refunds",
+      "destination": "/#trust",
+      "permanent": false
+    },
+    {
+      "source": "/support",
+      "destination": "/#trust",
+      "permanent": false
+    }
   ],
   "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-      { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" },
-      { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
-    ]},
-    { "source": "/demo/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/demo/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
   ]
 }
