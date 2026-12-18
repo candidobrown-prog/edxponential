@@ -53,7 +53,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="EdXponential home">Ed<i>X</i>ponential</a>
   <nav class="links" aria-label="Main">
-    <a href="#live">Live view</a><a href="#workflow">Try it</a><a href="#build">Build yours</a><a href="#tax">Tab Tax</a><a href="#pilot">Pilot</a><a href="#trust">Trust</a><a href="https://edxponential-platform.vercel.app/login">Log in</a>
+    <a href="#live">Live view</a><a href="#workflow">Try it</a><a href="#build">Build yours</a><a href="#tax">Tab Tax</a><a href="#publications">Publications</a><a href="#pilot">Pilot</a><a href="#trust">Trust</a><a href="https://edxponential-platform.vercel.app/login">Log in</a>
     <a class="btn or" href="https://calendly.com/bettered_solutions">Book a demo</a>
   </nav>
 </div></header>
@@ -454,6 +454,64 @@ input[type=range]{width:100%;accent-color:var(--or);min-height:44px}
 @media(max-width:860px){.steps4,.team{grid-template-columns:repeat(2,minmax(0,1fr))}.s4{margin-top:22px}}
 @media(max-width:520px){.steps4,.team{grid-template-columns:minmax(0,1fr)}}
 </style>
+<section class="band" id="publications">
+<style>
+#publications .pubgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px;align-items:stretch}
+@media(max-width:1000px){#publications .pubgrid{grid-template-columns:1fr;max-width:620px}}
+.pub{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.pub .cov{display:block;background:#0A0A0A;aspect-ratio:900/1165;overflow:hidden}
+.pub .cov img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.pub:hover .cov img{transform:scale(1.02)}
+.pub .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pub .aud{font-weight:700;font-size:14px;color:var(--ort)}
+.pub h3{font-size:24px;line-height:1.1;letter-spacing:-.02em}
+.pub p.d{color:var(--soft);font-size:16px;line-height:1.5}
+.pub .meta{font-size:14px;color:var(--soft);font-weight:700}
+.pub details.pd{border:1px solid var(--line);border-radius:12px;padding:0 16px;border-bottom:1px solid var(--line)}
+.pub details.pd summary{list-style:none;cursor:pointer;font-weight:700;font-size:16px;padding:14px 0;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px}
+.pub details.pd summary::-webkit-details-marker{display:none}
+.pub details.pd summary::after{content:"+";font-size:22px;color:var(--ort);line-height:1}
+.pub details.pd[open] summary::after{content:"\2212"}
+.pub details.pd ol{margin:0 0 16px 20px;display:grid;gap:6px;font-size:15px;color:var(--soft)}
+.pub details.pd ol b{color:var(--ink)}
+.pub details.get{border:0;padding:0}
+.pub details.get>summary{list-style:none;padding:0;display:block}
+.pub details.get>summary::after{content:none!important;display:none}
+.pub details.get{margin-top:auto}
+.pub details.get>summary::-webkit-details-marker{display:none}
+.pub details.get>summary .btn{width:100%}
+.pub details.get[open]>summary{display:none}
+.pform{display:grid;gap:12px;border:2px solid var(--or);border-radius:14px;padding:18px}
+.pform .t{font-weight:700;font-size:17px}
+.pform label{display:grid;gap:6px;font-size:14px;font-weight:700}
+.pform input[type=text],.pform input[type=email],.pform select{font:16px Arial,sans-serif;min-height:46px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.pform input:focus-visible,.pform select:focus-visible{outline:3px solid var(--or);outline-offset:1px}
+.pform fieldset{border:0;padding:0;margin:0;display:grid;gap:8px}
+.pform legend{font-size:14px;font-weight:700;margin-bottom:6px}
+.pform .chips{display:flex;flex-wrap:wrap;gap:8px}
+.pform .chips label{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:700;cursor:pointer;min-height:40px}
+.pform .chips input{accent-color:var(--or);width:18px;height:18px}
+.pform .chips label:has(input:checked){border-color:var(--or);background:rgba(204,85,0,.1)}
+.pform .opt{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft)}
+.pform .opt input{accent-color:var(--or);width:18px;height:18px;margin-top:1px;flex:none}
+.pform .err{color:var(--red);font-size:14px;font-weight:700;min-height:0}
+.pform .fine{font-size:13px;color:var(--soft);line-height:1.45}
+.pform .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.pdone{display:none;border:2px solid var(--grn);border-radius:14px;padding:18px;gap:12px}
+.pdone.on{display:grid}
+.pdone b{font-size:17px}
+.pdone p{font-size:15px;color:var(--soft)}
+.pubnote{margin-top:28px;color:var(--soft);font-size:15px;max-width:60em}
+</style>
+  <div class="wrap">
+    <p class="kick">Publications</p>
+    <h2>Read the edition written for your seat.</h2>
+    <p class="lead">Three free guides, one for each leader who runs schools. Each one names the problems on your desk, shows the real screens and lays out the prices. Tell us who you are, and the PDF is yours.</p>
+    <div class="pubgrid" id="pubgrid"></div>
+    <p class="pubnote">Printed copies are available for leadership retreats and board meetings. <a href="https://calendly.com/bettered_solutions" style="color:var(--ort);font-weight:700">Book a demo</a> and we'll bring them.</p>
+  </div>
+</section>
+
 <section class="band dk" id="pilot">
   <div class="wrap">
     <p class="kick">The 30-day pilot</p>
@@ -545,7 +603,7 @@ footer .logo{color:#fff}
 <footer>
   <div class="wrap fgrid">
     <div><a class="logo" href="#top">Ed<i>X</i>ponential</a><p style="margin-top:10px">A platform by BetterEd Solutions.<br>1455 Pennsylvania Avenue NW, Suite 400<br>Washington, DC 20004</p></div>
-    <div><h4>Product</h4><ul><li><a href="#live">Live view</a></li><li><a href="#workflow">Try a workflow</a></li><li><a href="#build">Build yours</a></li><li><a href="#tax">Tab Tax</a></li></ul></div>
+    <div><h4>Product</h4><ul><li><a href="#live">Live view</a></li><li><a href="#workflow">Try a workflow</a></li><li><a href="#build">Build yours</a></li><li><a href="#tax">Tab Tax</a></li><li><a href="#publications">Publications</a></li></ul></div>
     <div><h4>Get started</h4><ul><li><a href="https://calendly.com/bettered_solutions">Book a demo</a></li><li><a href="#pilot">30-day pilot</a></li><li><a href="#trust">Trust and security</a></li></ul></div>
     <div><h4>BetterEd Solutions</h4><ul><li><a href="https://www.betteredsolutions.org">betteredsolutions.org</a></li><li><a href="https://www.betteredsolutions.org">Coaching and school improvement</a></li><li><span style="display:inline-block;padding:6px 0">security@betteredsolutions.org</span></li></ul></div>
   </div>
@@ -747,5 +805,85 @@ $('dmain').addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(
 reset();wrender();
 }
 </script>
+<script>
+{
+const LEADS = {url: '__SB_URL__', key: '__SB_KEY__'};
+const PUBS = [
+ {slug:'superintendent', aud:'For superintendents', title:'The Superintendent Edition', head:'Every school. Every class. One screen.',
+  d:'For leaders of a district who need the truth about every school before the board meeting, not after the spring data.',
+  inside:['<b>Sound familiar?</b> Six problems on a superintendent\'s desk','<b>The Tab Tax:</b> sixteen tabs to one','<b>What EdXponential is:</b> district to family, one record','<b>Your 7:30 a.m.:</b> the district home screen, explained','<b>Goals and standards:</b> know what is slipping in time','<b>Culture and special education:</b> the whole system, protected','<b>Meet Eddy:</b> it drafts, you decide','<b>24 capabilities</b> in one sign-in','<b>Trust, privacy and security</b>','<b>Investment:</b> District Enterprise and school plans','<b>Your next step:</b> the free 30-day pilot']},
+ {slug:'charter-ceo', aud:'For charter network CEOs', title:'The Charter Network CEO Edition', head:'Run the network. Not the tabs.',
+  d:'For the CEO, Chief Schools Officer and COO who answer to a board, an authorizer and every family on the waitlist.',
+  inside:['<b>Sound familiar?</b> Six problems on a network CEO\'s desk','<b>The Tab Tax:</b> sixteen tabs to run three schools','<b>What EdXponential is:</b> network to family, one record','<b>Your network at 7:30 a.m.:</b> the CEO home screen, explained','<b>Operations and goals:</b> the back office off your leaders\' plates','<b>Families and alerts:</b> keep problems small','<b>Meet Eddy:</b> board prep in minutes','<b>24 capabilities</b> in one sign-in','<b>Trust, privacy and security</b>','<b>Investment:</b> Network Enterprise and campus plans','<b>Your next step:</b> the free 30-day pilot']},
+ {slug:'principal', aud:'For principals', title:'The Principal Edition', head:'Run the whole school. From one screen.',
+  d:'For the principal who became a principal to lead learning, not to manage twenty tabs before the first bell.',
+  inside:['<b>Sound familiar?</b> Six problems on a principal\'s desk','<b>The Tab Tax:</b> sixteen tabs to run one building','<b>What EdXponential is:</b> school to family, one record','<b>Before the first bell:</b> the principal home screen, explained','<b>Culture and coaching:</b> fix the culture, grow the teachers','<b>Alerts and families:</b> catch it early','<b>Meet Eddy:</b> lesson plan reminders and newsletters, drafted','<b>24 capabilities</b> in one sign-in','<b>Trust, privacy and security</b>','<b>Investment:</b> Foundation, Growth and Transformation','<b>Your next step:</b> the free 30-day pilot']}
+];
+const ROLES=['Superintendent or assistant superintendent','District leader or cabinet','Charter network CEO, CSO or COO','Network leader or central office','Principal','Assistant principal','Instructional coach','Teacher','School board member','Other'];
+const GRADES=['Pre-K','K to 5','6 to 8','9 to 12','Adult or other'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const saved=()=>{try{return JSON.parse(localStorage.getItem('edx_pub_reader')||'null')}catch(e){return null}};
+const pdf=s=>`/publications/edxponential-${s}-edition.pdf`;
+const grid=document.getElementById('pubgrid');
+grid.innerHTML=PUBS.map(p=>`
+<article class="pub" id="pub-${p.slug}">
+  <a class="cov" href="#get-${p.slug}" data-open="${p.slug}" aria-label="Get ${esc(p.title)}"><img src="/publications/edxponential-${p.slug}-cover.webp" alt="Cover of EdXponential, ${esc(p.title)}: ${esc(p.head)}" width="900" height="1165" loading="lazy"></a>
+  <div class="body">
+    <div class="aud">${p.aud}</div>
+    <h3>${esc(p.title)}</h3>
+    <p class="d">${esc(p.d)}</p>
+    <div class="meta">12 pages · Free PDF · Updated December 2026</div>
+    <details class="pd"><summary>What's inside</summary><ol>${p.inside.map(i=>`<li>${i}</li>`).join('')}</ol></details>
+    <details class="get" id="get-${p.slug}"><summary><span class="btn or">Get the free PDF</span></summary>
+      <form class="pform" data-slug="${p.slug}" novalidate>
+        <div class="t">Where should we send it?</div>
+        <label>Full name<input type="text" name="full_name" autocomplete="name" required maxlength="120"></label>
+        <label>Email<input type="email" name="email" autocomplete="email" required maxlength="200"></label>
+        <label>Your role<select name="role" required><option value="">Choose one</option>${ROLES.map(r=>`<option>${r}</option>`).join('')}</select></label>
+        <label>School, district or network<input type="text" name="organization" autocomplete="organization" maxlength="160"></label>
+        <fieldset><legend>Grades you serve</legend><div class="chips">${GRADES.map(g=>`<label><input type="checkbox" name="grades" value="${g}">${g}</label>`).join('')}</div></fieldset>
+        <label class="opt"><input type="checkbox" name="wants_updates" checked>Send me new publications and pilot openings from BetterEd Solutions. Unsubscribe anytime.</label>
+        <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="err" role="alert"></div>
+        <button class="btn or" type="submit">Download the PDF</button>
+        <p class="fine">We use your details only to send this guide and follow up about EdXponential. We never sell them.</p>
+      </form>
+      <div class="pdone" role="status"><b>It's yours.</b><p>Your download is starting. If it doesn't, use the button below.</p><a class="btn or" href="${pdf(p.slug)}" download>Download ${esc(p.title)}</a><a class="btn" style="border-color:var(--line);color:var(--ink)" href="https://calendly.com/bettered_solutions">Book a demo</a></div>
+    </details>
+  </div>
+</article>`).join('');
+
+function done(form){
+  const box=form.nextElementSibling; form.style.display='none'; box.classList.add('on');
+  const a=document.createElement('a'); a.href=pdf(form.dataset.slug); a.download=''; document.body.appendChild(a); a.click(); a.remove();
+}
+grid.querySelectorAll('[data-open]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const d=document.getElementById('get-'+a.dataset.open);d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'});const f=d.querySelector('input');f&&setTimeout(()=>f.focus({preventScroll:true}),400)}));
+const me=saved();
+grid.querySelectorAll('form.pform').forEach(form=>{
+  if(me){form.full_name.value=me.full_name||'';form.email.value=me.email||'';form.role.value=me.role||'';form.organization.value=me.organization||'';
+    form.querySelectorAll('[name=grades]').forEach(c=>c.checked=(me.grades||[]).includes(c.value));}
+  form.addEventListener('input',()=>{form.querySelector('.err').textContent=''});
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    const err=form.querySelector('.err'); err.textContent='';
+    if(form.website.value){done(form);return}
+    const body={full_name:form.full_name.value.trim(),email:form.email.value.trim(),role:form.role.value,organization:form.organization.value.trim()||null,
+      grades:[...form.querySelectorAll('[name=grades]:checked')].map(c=>c.value),publication:form.dataset.slug,wants_updates:form.wants_updates.checked,source:location.hostname+location.pathname};
+    if(body.full_name.length<2){err.textContent='Please add your full name.';form.full_name.focus();return}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(body.email)){err.textContent='Please check your email address.';form.email.focus();return}
+    if(!body.role){err.textContent='Please choose your role.';form.role.focus();return}
+    const btn=form.querySelector('button'); btn.disabled=true; btn.textContent='Sending...';
+    try{
+      const r=await fetch(LEADS.url+'/rest/v1/publication_leads',{method:'POST',headers:{'apikey':LEADS.key,'Authorization':'Bearer '+LEADS.key,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(body)});
+      if(!r.ok) throw new Error(r.status);
+      try{localStorage.setItem('edx_pub_reader',JSON.stringify({full_name:body.full_name,email:body.email,role:body.role,organization:body.organization,grades:body.grades}))}catch(_){}
+      done(form);
+    }catch(x){btn.disabled=false;btn.textContent='Download the PDF';err.textContent='Something went wrong on our side. Please try again in a minute.'}
+  });
+});
+if(location.hash.startsWith('#get-')){const d=document.getElementById(location.hash.slice(1));if(d){d.open=true}}
+}
+</script>
+
 </body>
 </html>

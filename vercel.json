@@ -8,6 +8,7 @@
     { "source": "/demo", "destination": "https://edxponential-platform.vercel.app/demo", "permanent": false },
     { "source": "/request-access", "destination": "https://calendly.com/bettered_solutions", "permanent": false },
     { "source": "/contact", "destination": "https://calendly.com/bettered_solutions", "permanent": false },
+    { "source": "/publications", "destination": "/#publications", "permanent": false },
     { "source": "/pricing", "destination": "/#pilot", "permanent": false },
     { "source": "/enterprise", "destination": "/#pilot", "permanent": false },
     { "source": "/invest", "destination": "/#pilot", "permanent": false },
@@ -30,6 +31,7 @@
       { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains" },
       { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
     ]},
-    { "source": "/demo/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] }
+    { "source": "/demo/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
+    { "source": "/publications/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=86400" }, { "key": "X-Robots-Tag", "value": "noindex" }] }
   ]
 }
