@@ -4,7 +4,7 @@
   "redirects": [
     {
       "source": "/book",
-      "destination": "https://calendly.com/bettered_solutions/schedule-a-call",
+      "destination": "https://calendly.com/bettered_solutions/edxponential-demo",
       "permanent": false
     },
     {
