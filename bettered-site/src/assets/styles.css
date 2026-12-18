@@ -956,3 +956,6 @@ h3, .h3 { letter-spacing: -.006em; line-height: 1.2; }
 .reader .form-status { color: var(--ink); margin-top: 1rem; }
 @media (max-width: 640px) { .reader-nav { display: none; } .reader-title { flex-basis: 100%; order: 2; } }
 @media (prefers-reduced-motion: reduce) { .leaf { transition: none; } }
+.leaf-face .hot { position: absolute; display: block; z-index: 2; }
+.leaf-face .hot:hover { background: rgba(255, 194, 14, .18); outline: 2px solid var(--signal); }
+.leaf-face .hot:focus-visible { outline: 3px solid var(--signal); outline-offset: 0; }

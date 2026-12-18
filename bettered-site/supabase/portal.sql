@@ -16,6 +16,7 @@ create table public.portal_documents (
   pdf_file text not null,             -- original PDF file name inside the document's folder
   published boolean not null default false,
   version text not null default '1',  -- bump when pages are re-rendered so browsers fetch new images
+  links jsonb not null default '[]'::jsonb, -- the PDF's own links (table of contents and cross references), kept clickable in the reader
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()
 );

@@ -24,9 +24,18 @@
     $('[data-reader-count]', root).textContent = 'of ' + n;
     var jump = $('[data-reader-jump]', root); jump.max = n;
 
+    var links = Array.isArray(doc.links) ? doc.links : [];
+    function hot(p, live) {
+      return links.filter(function (l) { return l.p === p; }).map(function (l) {
+        var st = 'left:' + (l.b[0] * 100) + '%;top:' + (l.b[1] * 100) + '%;width:' + (l.b[2] * 100) + '%;height:' + (l.b[3] * 100) + '%';
+        var tab = live ? '' : ' tabindex="-1" aria-hidden="true"';
+        if (l.to) return '<a class="hot" href="#p=' + l.to + '" data-go="' + l.to + '" style="' + st + '"' + tab + ' aria-label="Go to page ' + l.to + '"></a>';
+        return '<a class="hot" href="' + esc(l.uri) + '" target="_blank" rel="noopener" style="' + st + '"' + tab + ' aria-label="Open link: ' + esc(l.uri) + '"></a>';
+      }).join('');
+    }
     function img(p, cls) {
       if (!p || p > n) return '<div class="leaf-face blank ' + (cls || '') + '" aria-hidden="true"></div>';
-      return '<div class="leaf-face ' + (cls || '') + '"><img src="' + esc(pageUrls[p - 1]) + '" alt="Page ' + p + ' of ' + n + ', ' + esc(title) + '" decoding="async" draggable="false"></div>';
+      return '<div class="leaf-face ' + (cls || '') + '"><img src="' + esc(pageUrls[p - 1]) + '" alt="Page ' + p + ' of ' + n + ', ' + esc(title) + '" decoding="async" draggable="false">' + hot(p, !cls) + '</div>';
     }
     // In spread mode the cover sits alone on the right; then 2-3, 4-5, ...
     function spreadOf(p) { return p <= 1 ? [0, 1] : (p % 2 === 0 ? [p, p + 1] : [p - 1, p]); }
@@ -101,7 +110,10 @@
       if (sx === null) return; var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy; sx = null;
       if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) { if (dx < 0) next(); else prev(); }
     });
-    book.addEventListener('click', function (e) { var r = book.getBoundingClientRect(); if (e.clientX - r.left > r.width / 2) next(); else prev(); });
+    book.addEventListener('click', function (e) {
+      var h = e.target.closest && e.target.closest('a.hot');
+      if (h) { var to = +h.getAttribute('data-go'); if (to) { e.preventDefault(); go(to); } return; }
+      var r = book.getBoundingClientRect(); if (e.clientX - r.left > r.width / 2) next(); else prev(); });
     var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { if (!busy) draw(); }, 120); });
 
     // Page list
