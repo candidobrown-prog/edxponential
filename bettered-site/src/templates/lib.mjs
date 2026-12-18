@@ -91,7 +91,7 @@ function header(path) {
   <aside class="utility-bar" aria-label="Contact and quick links"><div class="container utility-inner">
     <p><a href="tel:+18007350953">${esc(site.phone)}</a> · <a href="mailto:${site.email}">${esc(site.email)}</a></p>
     <nav aria-label="Utility"><ul role="list">
-      <li><a href="/school-health-index/">School Health Index</a></li><li><a href="/procurement/">Procurement</a></li><li><a href="/partner/">Partner</a></li><li><a href="/contact/">Contact</a></li>
+      <li><a href="/school-health-index/">School Health Index</a></li><li><a href="/partner/">Partner With Us</a></li><li><a href="/donate/">Donate</a></li><li><a href="/invest/">Invest</a></li><li><a href="/portal/">Client Portal</a></li><li><a href="/contact/">Contact</a></li>
       <li><a class="utility-cta" href="${esc(site.primaryCta.href)}" data-track="CTA utility">${esc(site.primaryCta.label)} →</a></li></ul></nav>
   </div></aside>
   <header class="site-header">
@@ -106,7 +106,7 @@ function header(path) {
   <div class="mobile-menu" id="mobile-menu">
     <nav aria-label="Mobile"><ul role="list">${nav.map((n) => `<li><a href="${n.href}" ${isCurrent(n.href)}>${esc(n.label)}</a></li>`)}</ul>
     <ul role="list" class="utility" style="margin-top:1.5rem">
-      <li><a href="/school-health-index/">School Health Index</a></li><li><a href="/procurement/">Procurement</a></li><li><a href="/partner/">Partner</a></li><li><a href="/contact/">Contact</a></li></ul>
+      <li><a href="/school-health-index/">School Health Index</a></li><li><a href="/partner/">Partner With Us</a></li><li><a href="/donate/">Donate</a></li><li><a href="/invest/">Invest</a></li><li><a href="/portal/">Client Portal</a></li><li><a href="/contact/">Contact</a></li></ul>
     ${btn(site.primaryCta.label, site.primaryCta.href, { track: 'CTA mobile menu' })}</nav>
   </div>`;
 }

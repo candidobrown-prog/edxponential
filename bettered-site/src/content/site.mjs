@@ -52,13 +52,21 @@ export const footerNav = [
   ]},
   { heading: 'Company', links: [
     { label: 'About', href: '/about/' },
-    { label: 'Partner', href: '/partner/' },
+    { label: 'Partner With Us', href: '/partner/' },
+    { label: 'Donate', href: '/donate/' },
+    { label: 'Invest', href: '/invest/' },
     { label: 'Procurement', href: '/procurement/' },
+    { label: 'Client Portal', href: '/portal/' },
     { label: 'Contact', href: '/contact/' },
   ]},
   { heading: 'Policies', links: [
-    { label: 'Privacy', href: '/privacy/' },
-    { label: 'Accessibility', href: '/accessibility/' },
+    { label: 'Privacy Policy', href: '/privacy/' },
+    { label: 'Terms of Service', href: '/terms/' },
+    { label: 'Contribution and Refund Policy', href: '/contributions/' },
+    { label: 'Cookie Policy', href: '/cookies/' },
+    { label: 'Accessibility Statement', href: '/accessibility/' },
+    { label: 'Security and Trust', href: '/security/' },
+    { label: 'Acceptable Use', href: '/acceptable-use/' },
   ]},
 ];
 

@@ -1,0 +1,7 @@
+# Donate, Invest, Partner With Us and Policy Set (betteredsolutions.org)
+
+Branch `bettered-pages-donate-invest-partner-2026-12-18`, kept separate and unmerged. **Flag: this `bettered-site` folder was found on the edxponential repo's `claude/bettered-launch-fixes` branch (last commit Nov 26). It is not verified as the code behind the live betteredsolutions.org.**
+
+New: `/donate/`, `/invest/`, `/partner/` (rebuilt with the form), `/terms/`, `/contributions/`, `/cookies/`, `/security/`, `/acceptable-use/`. Updated: `/privacy/`, `/accessibility/`. The `/terms/` and `/trust/` redirects to `/privacy/` are gone (`/trust/` now goes to `/security/`). CSP adds Google reCAPTCHA hosts and Stripe checkout as a form target. Utility bar and footer carry the new links; Procurement stays in the footer.
+
+Same rules, switches and attorney-review flags as edxponential.org (see BUILD-NOTES.md on the edxponential website branch): payments off until `PAYMENTS_LIVE=true` plus the Foundation's own live Stripe key; no tax-deduction promise; no equity offered; badges earned versus in progress kept separate; partner logo and naming permissions separate and confirmed by email. Env: `RESEND_API_KEY`, `MAIL_FROM`, `SUPPORT_TO`, `PARTNERS_TO`, `RECAPTCHA_SITE_KEY`, `RECAPTCHA_SECRET_KEY`, `PAYMENTS_LIVE`, `STRIPE_SECRET_KEY`, `SITE_URL=https://betteredsolutions.org`, `STUDENT_PRIVACY_PLEDGE_SIGNED`. `package.json` now has `"type": "module"`; `api/contact.js` already used ES module syntax.

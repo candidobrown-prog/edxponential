@@ -15,5 +15,6 @@
     "axe-core": "^4.10.2",
     "html-validate": "^8.24.1",
     "lighthouse": "^12.2.1"
-  }
+  },
+  "type": "module"
 }

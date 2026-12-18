@@ -11,6 +11,8 @@ import { join, dirname } from 'node:path';
 import { site, solutions, caseStudies, insights } from './src/content/site.mjs';
 import * as P from './src/templates/pages.mjs';
 import * as SHI from './src/templates/shi.mjs';
+import * as S from './src/templates/support.mjs';
+import * as PORTAL from './src/templates/portal.mjs';
 
 const PREVIEW = process.argv.includes('--preview');
 const OUT = PREVIEW ? 'preview' : 'dist';
@@ -34,11 +36,19 @@ const routes = [
   ['/insights/', P.insightsIndex(insights.filter(visible))],
   ...insights.filter((a) => visible(a) && a.status !== 'external').map((a) => [`/insights/${a.slug}/`, P.article(a)]),
   ['/about/', P.about()],
-  ['/partner/', P.partner()],
+  ['/partner/', S.partnerWithUs()],
+  ['/donate/', S.donate()],
+  ['/invest/', S.invest()],
   ['/procurement/', P.procurement()],
   ['/contact/', P.contact()],
-  ['/privacy/', P.privacy()],
-  ['/accessibility/', P.accessibility()],
+  ['/privacy/', S.privacy()],
+  ['/accessibility/', S.accessibility()],
+  ['/terms/', S.terms()],
+  ['/contributions/', S.contributions()],
+  ['/cookies/', S.cookies()],
+  ['/security/', S.security()],
+  ['/acceptable-use/', S.acceptableUse()],
+  ...PORTAL.routes(),
   ['/404.html', P.notFound()],
 ];
 
