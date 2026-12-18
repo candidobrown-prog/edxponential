@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EdXrAI Demo | Cedar Hollow K-8 (fictional school)</title>
+<meta name="description" content="Walk the EdXrAI principal journey on a fictional school with synthetic data.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/work-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/demo/app.css">
+</head>
+<body class="app">
+<a class="skip" href="#view">Skip to content</a>
+<header class="top"><div class="wrap wide">
+  <a class="brand" href="/" aria-label="EdXrAI, home"><b>EdX<i>r</i>AI</b><span>Demo</span></a>
+  <p class="school"><span class="tag syn">Synthetic demonstration</span> <strong>Cedar Hollow K-8</strong> <span class="muted-ink">Fictional school · Principal view · Week 14</span></p>
+  <nav aria-label="Demo"><button class="btn gold sm" type="button" data-tour>Guided tour</button><button class="btn ghost sm" type="button" data-reset>Reset demo</button></nav>
+</div></header>
+<div class="shell">
+  <aside class="rail" aria-label="Journey">
+    <ol>
+      <li><a href="#school" data-nav="school"><span>1</span>Living School</a></li>
+      <li><a href="#room" data-nav="room"><span>2</span>Room 207</a></li>
+      <li><a href="#decide" data-nav="decide"><span>3</span>Principal decision</a></li>
+      <li><a href="#command" data-nav="command"><span>4</span>Command Center</a></li>
+      <li><a href="#implement" data-nav="implement"><span>5</span>Implementation</a></li>
+      <li><a href="#outcome" data-nav="outcome"><span>6</span>Fresh evidence</a></li>
+      <li><a href="#truth" data-nav="truth"><span>7</span>What is real today</a></li>
+    </ol>
+    <div class="legend" aria-label="Status colors">
+      <p class="rail-h">Status</p>
+      <span><i class="sw below"></i>Below</span><span><i class="sw approach"></i>Approaching</span><span><i class="sw meet"></i>Meeting</span><span><i class="sw exceed"></i>Exceeding</span><span><i class="sw nodata"></i>Not enough evidence</span>
+    </div>
+  </aside>
+  <main id="view" class="view" tabindex="-1" aria-live="polite"></main>
+</div>
+<div class="tour" data-tour-box hidden role="dialog" aria-modal="false" aria-labelledby="tour-h">
+  <p class="tour-step" data-tour-step></p>
+  <h2 id="tour-h" data-tour-title></h2>
+  <p data-tour-text></p>
+  <div class="tour-actions"><button class="btn ghost sm" type="button" data-tour-prev>Back</button><button class="btn gold sm" type="button" data-tour-next>Next</button><button class="tour-x" type="button" data-tour-close aria-label="Close the tour">×</button></div>
+</div>
+<script src="/demo/app.js" defer></script>
+</body>
+</html>
