@@ -13,7 +13,7 @@
 <meta property="og:site_name" content="EdXponential">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#151922">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23151922'/%3E%3Ctext x='32' y='54' font-family='Arial' font-weight='700' font-size='44' text-anchor='middle' fill='%23D84D0F'%3EX%3C/text%3E%3Cpath d='M25 15 L32 8 L39 15' fill='none' stroke='%23D84D0F' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/brand/favicon-curve-32.svg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"EdXponential","url":"https://edxponential.org/","applicationCategory":"EducationalApplication","operatingSystem":"Web","publisher":{"@type":"Organization","name":"BetterEd Solutions LLC","url":"https://www.betteredsolutions.org","address":{"@type":"PostalAddress","streetAddress":"1455 Pennsylvania Avenue NW, Suite 400","addressLocality":"Washington","addressRegion":"DC","postalCode":"20004","addressCountry":"US"}}}</script>
 <style>
 /* EdXponential locked brand. Ink #151922, Paper #FAF7F2, White, Burnt Orange #D84D0F only on the X, the caret and accent shapes (never text or controls). Warm smoke neutrals. Square corners. Arial. Meaning colors by meaning only: green on track, blue steady, amber watch, red act. */
@@ -50,17 +50,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 <style>
 .nav{position:sticky;top:0;z-index:40;background:rgba(21,25,34,.94);backdrop-filter:blur(12px);color:#fff;padding:10px max(5vw,16px);border-bottom:1px solid #2E323C}
 .nav .wrap{display:flex;align-items:center;gap:24px}
-.logo{font:400 24px Arial,sans-serif;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
-.logo b{font-weight:700}
-.logo i{font-style:normal;color:#D84D0F;display:inline-block;position:relative}
-.logo i::before{content:"";position:absolute;left:50%;top:-.4em;width:.3em;height:.3em;border-left:.085em solid #D84D0F;border-top:.085em solid #D84D0F;transform:translateX(-50%) rotate(45deg)}
+/* Official EdXponential wordmark from the brand kit SVG masters: reversed on dark, primary on light. */
+.logo{display:inline-flex;align-items:center;text-decoration:none;line-height:0}.logo img{display:block;height:36px;width:auto}
 .links{display:flex;gap:24px;align-items:center;margin-left:auto}
 .links a{text-decoration:none;color:#E2E0DC;font-size:15px;font-weight:700;padding:10px 0}.links a:hover{color:#fff}
 .links .btn{min-height:44px;padding:0 20px}
 @media(max-width:900px){.links a:not(.btn){display:none}}
 </style>
 <header class="nav"><div class="wrap">
-  <a class="logo" href="#top" aria-label="EdXponential home"><b>Ed<i>X</i></b>ponential</a>
+  <a class="logo" href="#top" aria-label="EdXponential home"><img src="/brand/edxponential-wordmark-reversed.svg" alt="" width="181" height="36"></a>
   <nav class="links" aria-label="Main">
     <a href="#live">Live view</a><a href="#workflow">Try it</a><a href="#build">Build yours</a><a href="#tax">Tab Tax</a><a href="#pilot">Pilot</a><a href="#trust">Trust</a><a href="https://edxponential-platform.vercel.app/login">Log in</a>
     <a class="btn or" href="/book">Book a demo</a>
@@ -536,7 +534,7 @@ footer{background:var(--k);color:#E2E0DC;padding:44px max(5vw,16px) 48px;border-
 footer h4{color:#fff;margin:0 0 8px;font-size:15px;letter-spacing:0}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 footer a{text-decoration:none;display:inline-block;padding:6px 0}footer a:hover{color:#fff;text-decoration:underline}
-footer .logo{color:#fff}
+
 @media(max-width:860px){.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.fgrid{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -553,7 +551,7 @@ footer .logo{color:#fff}
 
 <footer>
   <div class="wrap fgrid">
-    <div><a class="logo" href="#top"><b>Ed<i>X</i></b>ponential</a><p style="margin-top:10px">A platform by BetterEd Solutions.<br>1455 Pennsylvania Avenue NW, Suite 400<br>Washington, DC 20004</p></div>
+    <div><a class="logo" href="#top" aria-label="EdXponential home"><img src="/brand/edxponential-wordmark-reversed.svg" alt="" width="181" height="36"></a><p style="margin-top:10px">A platform by BetterEd Solutions.<br>1455 Pennsylvania Avenue NW, Suite 400<br>Washington, DC 20004</p></div>
     <div><h4>Product</h4><ul><li><a href="#live">Live view</a></li><li><a href="#workflow">Try a workflow</a></li><li><a href="#build">Build yours</a></li><li><a href="#tax">Tab Tax</a></li></ul></div>
     <div><h4>Get started</h4><ul><li><a href="/book">Book a demo</a></li><li><a href="#pilot">30-day pilot</a></li><li><a href="#trust">Trust and security</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
     <div><h4>BetterEd Solutions</h4><ul><li><a href="https://www.betteredsolutions.org">betteredsolutions.org</a></li><li><a href="https://www.betteredsolutions.org">Coaching and school improvement</a></li><li><span style="display:inline-block;padding:6px 0">security@betteredsolutions.org</span></li></ul></div>
@@ -747,7 +745,7 @@ const V={
   if(w.step>=1)h+=`<div class="dpanel"><p><b>Which school?</b></p><div class="dopts">${S.map(([n])=>`<button data-a="d-school" data-v="${n}" aria-pressed="${w.school===n}" ${w.step>1?'disabled':''}>${n}</button>`).join('')}</div>${w.school?`<p class="dnote">${w.school==='Cedar Ridge Middle'?'Grade 7 is 9 points below the other grades; two math teachers are new this year.':w.school==='Lakeside Middle'?'Highest of the three; uses a common unit check every two weeks.':'Steady gains since week 3; on-time arrival is down.'} Student-level records stay with the school.</p>`:''}${w.step===1?`<div class="drow"><button class="dact go" data-a="d-flag" ${w.school?'':'disabled'}>Flag for follow-up</button></div>`:''}</div>`;
   if(w.step>=2)h+=`<div class="dok" role="status"><b>✓ Flagged for follow-up</b><dl><dt>School</dt><dd>${esc(w.school)}</dd><dt>Item</dt><dd>Math on-track rate, fall benchmark</dd><dt>Owner</dt><dd>Principal, with the district math lead</dd><dt>Check back</dt><dd>Next principals' meeting</dd></dl><div class="drow"><button class="dlink" data-a="d-undo">Undo</button></div></div>`+wn('Same definition, school context, a clear owner.');return h}};
 const wrender=()=>{const c=P[path];
- $('dside').innerHTML=`<b>Ed<i>X</i>ponential</b>${c.side.map((t,i)=>`<span class="${i===c.on?'on':''}">${t}</span>`).join('')}<small>${c.view}</small>`;
+ $('dside').innerHTML=`<b><img src="/brand/edxponential-wordmark-reversed.svg" alt="EdXponential" width="131" height="26" style="display:block;height:26px;width:auto"></b>${c.side.map((t,i)=>`<span class="${i===c.on?'on':''}">${t}</span>`).join('')}<small>${c.view}</small>`;
  $('dmain').innerHTML=`<div class="dhead"><h3>${path==='district'?'Network snapshot':path==='coach'?'Coaching':'School snapshot'}</h3><span>${c.school}</span></div>${stepper()}${V[path]()}<div class="dfoot"><span>Sample school and people</span><button class="dlink" data-a="reset">Reset this demo</button></div>`;
  document.querySelectorAll('.dtabs .chip').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.path===path)))};
 const go=p=>{path=p;reset();wrender()};
