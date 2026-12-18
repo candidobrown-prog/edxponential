@@ -16,7 +16,7 @@ const BADGES = {
         <polyline points="4,6 5.5,7.5 8,4.5" stroke="white" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
       </svg>
     ),
-    style: 'bg-[#0a0a0a] text-white border-white/10',
+    style: 'bg-[#151922] text-white border-white/10',
     glow: false,
   },
   founder: {
@@ -70,7 +70,7 @@ const BADGES = {
         <line x1="2" y1="10" x2="10" y2="10" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round"/>
       </svg>
     ),
-    style: 'bg-[#0a0a0a] text-white/80 border-white/[0.1]',
+    style: 'bg-[#151922] text-white/80 border-white/[0.1]',
     glow: false,
   },
   ai_pioneer: {
@@ -117,7 +117,7 @@ const BADGES = {
         <circle cx="8.5" cy="2.5" r="1.5" stroke="currentColor" strokeWidth="1.1"/>
       </svg>
     ),
-    style: 'bg-[#0a0a0a] text-white/85 border-white/[0.12]',
+    style: 'bg-[#151922] text-white/85 border-white/[0.12]',
     glow: false,
   },
 };

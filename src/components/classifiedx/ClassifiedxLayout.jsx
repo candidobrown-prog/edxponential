@@ -78,7 +78,7 @@ export default function ClassifiedxLayout() {
         </button>
       </aside>
 
-      <main className="flex-1 overflow-y-auto bg-[#0a0a0a]">
+      <main className="flex-1 overflow-y-auto bg-[#151922]">
         <Outlet />
       </main>
     </div>

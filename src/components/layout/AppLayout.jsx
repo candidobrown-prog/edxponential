@@ -12,10 +12,10 @@ export default function AppLayout() {
   useEffect(() => {base44.auth.me().then(setUser).catch(() => {});}, []);
 
   return (
-    <div className="min-h-screen bg-[#f7f7f7] dark:bg-[#0a0a0a]">
+    <div className="min-h-screen bg-[#f7f7f7] dark:bg-[#151922]">
       <Sidebar />
       <main className="ml-[220px] min-h-screen transition-all duration-300">
-        <div className="sticky top-0 z-30 h-14 bg-[#f7f7f7]/90 dark:bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-black/[0.06] dark:border-white/[0.05] px-8 flex items-center justify-between">
+        <div className="sticky top-0 z-30 h-14 bg-[#f7f7f7]/90 dark:bg-[#151922]/90 backdrop-blur-xl border-b border-black/[0.06] dark:border-white/[0.05] px-8 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <img src="https://media.base44.com/images/public/69f64dbf5c37a4db77e0e302/21d29b7f0_64B1F443-0AD3-403D-B726-ABEF11D14419.png"
 

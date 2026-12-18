@@ -10,7 +10,7 @@ import { EdxButtonLoader } from './EdxLoader';
 
 const VARIANTS = {
   // Primary — white on dark bg
-  primary: 'bg-white text-[#0a0a0a] hover:bg-zinc-100 shadow-[0_2px_20px_rgba(255,255,255,0.06)]',
+  primary: 'bg-white text-[#151922] hover:bg-zinc-100 shadow-[0_2px_20px_rgba(255,255,255,0.06)]',
   // Secondary — ghost bordered
   secondary: 'border border-white/15 text-white/70 hover:bg-white/[0.06] hover:text-white',
   // Ghost
@@ -18,7 +18,7 @@ const VARIANTS = {
   // Destructive
   danger: 'bg-red-950 text-red-300 border border-red-900/50 hover:bg-red-900',
   // Inverse (for light backgrounds)
-  dark: 'bg-[#0a0a0a] text-white hover:bg-zinc-900',
+  dark: 'bg-[#151922] text-white hover:bg-zinc-900',
   // Premium / CTA
   premium: 'bg-gradient-to-r from-zinc-900 to-zinc-800 text-white border border-white/10 hover:border-white/20 shadow-[0_4px_24px_rgba(0,0,0,0.4)]',
 };

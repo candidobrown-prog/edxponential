@@ -11,7 +11,7 @@ export function EdxSpinner({ size = 28, color = 'white' }) {
   return (
     <svg width={size} height={size} viewBox="0 0 28 28" fill="none" className="animate-spin">
       <circle cx="14" cy="14" r="11" stroke={`${color === 'white' ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.08)'}`} strokeWidth="1.5"/>
-      <path d="M14 3a11 11 0 0 1 11 11" stroke={color === 'white' ? 'white' : '#0a0a0a'} strokeWidth="1.5" strokeLinecap="round"/>
+      <path d="M14 3a11 11 0 0 1 11 11" stroke={color === 'white' ? 'white' : '#151922'} strokeWidth="1.5" strokeLinecap="round"/>
     </svg>
   );
 }

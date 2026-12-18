@@ -227,7 +227,7 @@ export default function Landing() {
       </section>
 
       {/* STATS */}
-      <section className="py-20 px-6 border-y border-white/6 bg-[#0a0a0a]">
+      <section className="py-20 px-6 border-y border-white/6 bg-[#151922]">
         <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8">
           {stats.map((s, i) => (
             <motion.div key={i}
@@ -289,7 +289,7 @@ export default function Landing() {
       </section>
 
       {/* PLATFORM ECOSYSTEM STRIP */}
-      <section className="py-20 px-6 bg-[#0a0a0a] border-y border-white/5">
+      <section className="py-20 px-6 bg-[#151922] border-y border-white/5">
         <div className="max-w-6xl mx-auto">
           <motion.div
             initial={{ opacity: 0 }} whileInView={{ opacity: 1 }}
@@ -361,7 +361,7 @@ export default function Landing() {
       </section>
 
       {/* CTA / EMAIL CAPTURE */}
-      <section className="py-32 px-6 bg-[#0a0a0a] border-t border-white/6">
+      <section className="py-32 px-6 bg-[#151922] border-t border-white/6">
         <div className="max-w-2xl mx-auto text-center">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-white/8 bg-white/4 mb-8 text-[10px] text-white/40 font-bold tracking-widest uppercase">

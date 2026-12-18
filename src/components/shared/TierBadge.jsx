@@ -4,7 +4,7 @@ import { cn } from '@/lib/utils';
 const TIERS = {
   founders_sphere: {
     label: 'Founders Sphere',
-    style: 'bg-[#0a0a0a] text-white border border-white/10',
+    style: 'bg-[#151922] text-white border border-white/10',
     dot: 'bg-white',
   },
   executive_entourage: {
@@ -29,7 +29,7 @@ const TIERS = {
   },
   edvestors: {
     label: 'edVestors',
-    style: 'bg-[#0a0a0a] text-white border border-white/20',
+    style: 'bg-[#151922] text-white border border-white/20',
     dot: 'bg-white',
   },
 };

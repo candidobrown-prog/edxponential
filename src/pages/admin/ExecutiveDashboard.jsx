@@ -60,7 +60,7 @@ export default function ExecutiveDashboard() {
   const activeIcon = TABS.find(t => t.id === activeTab)?.icon;
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-white" style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}>
+    <div className="min-h-screen bg-[#151922] text-white" style={{ fontFamily: 'Arial, Helvetica, sans-serif' }}>
       {/* Header */}
       <div className="border-b border-white/[0.07] bg-black px-6 lg:px-10 py-5 sticky top-0 z-40">
         <div className="max-w-[1600px] mx-auto flex items-center justify-between gap-4">

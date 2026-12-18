@@ -24,7 +24,7 @@ const STAGE_LABELS = {
 };
 
 const ORG_COLORS = [
-  '#0a0a0a', '#1e293b', '#1c1917', '#134e4a', '#1e1b4b', '#450a0a',
+  '#151922', '#1e293b', '#1c1917', '#134e4a', '#1e1b4b', '#450a0a',
 ];
 function getColor(str) {
   if (!str) return ORG_COLORS[0];
@@ -42,7 +42,7 @@ function SectionLabel({ children }) {
   );
 }
 
-function MetricBar({ label, value, color = '#0a0a0a' }) {
+function MetricBar({ label, value, color = '#151922' }) {
   return (
     <div>
       <div className="flex items-center justify-between mb-1.5">
@@ -119,7 +119,7 @@ export default function DealDetail() {
   const pct = seeking > 0 ? Math.min(100, Math.round((committed / seeking) * 100)) : 0;
 
   const performanceMetrics = [
-    deal.reading_proficiency && { label: 'Reading Proficiency', value: deal.reading_proficiency, color: '#0a0a0a' },
+    deal.reading_proficiency && { label: 'Reading Proficiency', value: deal.reading_proficiency, color: '#151922' },
     deal.math_proficiency && { label: 'Math Proficiency', value: deal.math_proficiency, color: '#374151' },
     deal.attendance_rate && { label: 'Attendance Rate', value: deal.attendance_rate, color: '#6b7280' },
     deal.teacher_retention && { label: 'Teacher Retention', value: deal.teacher_retention, color: '#9ca3af' },
@@ -280,7 +280,7 @@ export default function DealDetail() {
                           <XAxis dataKey="name" tick={{ fontSize: 10 }} axisLine={false} tickLine={false} />
                           <YAxis domain={[0, 100]} tick={{ fontSize: 10 }} axisLine={false} tickLine={false} unit="%" width={28} />
                           <Tooltip formatter={(v) => `${v}%`} contentStyle={{ borderRadius: 8, border: 'none', background: '#111', color: '#fff', fontSize: 11 }} />
-                          <Bar dataKey="value" radius={[4, 4, 0, 0]} fill="#0a0a0a" />
+                          <Bar dataKey="value" radius={[4, 4, 0, 0]} fill="#151922" />
                         </BarChart>
                       </ResponsiveContainer>
                     </div>

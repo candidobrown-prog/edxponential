@@ -93,7 +93,7 @@ export default function RoleSwitcher({ userEmail }) {
           onClick={() => setOpen(o => !o)}
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.97 }}
-          className="flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-[#0a0a0a] border border-white/12 shadow-2xl shadow-black/50 hover:border-white/20 transition-all"
+          className="flex items-center gap-2.5 px-4 py-2.5 rounded-2xl bg-[#151922] border border-white/12 shadow-2xl shadow-black/50 hover:border-white/20 transition-all"
         >
           <div className="w-6 h-6 rounded-lg bg-white/10 flex items-center justify-center">
             <current.icon className="w-3.5 h-3.5 text-white/70" />
