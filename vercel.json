@@ -48,11 +48,6 @@
       "permanent": false
     },
     {
-      "source": "/pricing",
-      "destination": "/#pilot",
-      "permanent": false
-    },
-    {
       "source": "/enterprise",
       "destination": "/#pilot",
       "permanent": false
@@ -131,6 +126,11 @@
       "source": "/cookie-policy",
       "destination": "/cookies",
       "permanent": true
+    },
+    {
+      "source": "/free-trial",
+      "destination": "/trial",
+      "permanent": false
     }
   ],
   "headers": [
@@ -163,6 +163,12 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/trial-sweep",
+      "schedule": "15 13 * * *"
     }
   ]
 }
