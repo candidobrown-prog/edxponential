@@ -55,12 +55,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .links{display:flex;gap:24px;align-items:center;margin-left:auto}
 .links a{text-decoration:none;color:#E2E0DC;font-size:15px;font-weight:700;padding:10px 0}.links a:hover{color:#fff}
 .links .btn{min-height:44px;padding:0 20px}
-@media(max-width:900px){.links a:not(.btn){display:none}}
+@media(max-width:1240px){.links a[href^="#"]{display:none}}@media(max-width:900px){.links a:not(.btn){display:none}}
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="EdXponential home"><img src="/brand/edxponential-wordmark-reversed-transparent.svg" alt="" width="181" height="36"></a>
   <nav class="links" aria-label="Main">
-    <a href="#live">Live view</a><a href="#workflow">Try it</a><a href="#build">Build yours</a><a href="#tax">Tab Tax</a><a href="#pilot">Pilot</a><a href="#trust">Trust</a><a href="https://edxponential-platform.vercel.app/login">Log in</a>
+    <a href="#live">Live view</a><a href="#workflow">Try it</a><a href="#build">Build yours</a><a href="#tax">Tab Tax</a><a href="#pilot">Pilot</a><a href="#trust">Trust</a><a href="/donate">Donate</a><a href="/invest">Invest</a><a href="/partner">Partner With Us</a><a href="https://edxponential-platform.vercel.app/login">Log in</a>
     <a class="btn or" href="/book">Book a demo</a>
   </nav>
 </div></header>
@@ -530,7 +530,7 @@ details p{padding:0 0 20px;color:var(--soft);max-width:44em}
 .final h2{font-size:clamp(56px,9vw,124px);letter-spacing:-.045em;line-height:.92}
 .status{margin-top:34px;font-size:14px;color:#B9B6B2;border-top:1px solid #2E323C;padding-top:16px;max-width:52em}
 footer{background:var(--k);color:#E2E0DC;padding:44px max(5vw,16px) 48px;border-top:1px solid #2E323C;font-size:15px}
-.fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:28px}
+.fgrid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(4,minmax(0,1fr));gap:28px}
 footer h4{color:#fff;margin:0 0 8px;font-size:15px;letter-spacing:0}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 footer a{text-decoration:none;display:inline-block;padding:6px 0}footer a:hover{color:#fff;text-decoration:underline}
@@ -553,10 +553,11 @@ footer a{text-decoration:none;display:inline-block;padding:6px 0}footer a:hover{
   <div class="wrap fgrid">
     <div><a class="logo" href="#top" aria-label="EdXponential home"><img src="/brand/edxponential-wordmark-reversed-transparent.svg" alt="" width="181" height="36"></a><p style="margin-top:10px">A platform by BetterEd Solutions.<br>1455 Pennsylvania Avenue NW, Suite 400<br>Washington, DC 20004</p></div>
     <div><h4>Product</h4><ul><li><a href="#live">Live view</a></li><li><a href="#workflow">Try a workflow</a></li><li><a href="#build">Build yours</a></li><li><a href="#tax">Tab Tax</a></li></ul></div>
-    <div><h4>Get started</h4><ul><li><a href="/book">Book a demo</a></li><li><a href="#pilot">30-day pilot</a></li><li><a href="#trust">Trust and security</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Use</a></li></ul></div>
+    <div><h4>Get started</h4><ul><li><a href="/book">Book a demo</a></li><li><a href="#pilot">30-day pilot</a></li><li><a href="#trust">Trust and security</a></li><li><a href="/donate">Donate</a></li><li><a href="/invest">Invest</a></li><li><a href="/partner">Partner With Us</a></li></ul></div>
+    <div><h4>Policies</h4><ul><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li><li><a href="/contributions">Contribution and Refund Policy</a></li><li><a href="/cookies">Cookie Policy</a></li><li><a href="/accessibility">Accessibility Statement</a></li><li><a href="/security">Security and Trust</a></li><li><a href="/acceptable-use">Acceptable Use</a></li></ul></div>
     <div><h4>BetterEd Solutions</h4><ul><li><a href="https://www.betteredsolutions.org">betteredsolutions.org</a></li><li><a href="https://www.betteredsolutions.org">Coaching and school improvement</a></li><li><span style="display:inline-block;padding:6px 0">security@betteredsolutions.org</span></li></ul></div>
   </div>
-  <p class="wrap" style="margin-top:28px;font-size:14px;color:#B9B6B2">© 2026 BetterEd Solutions LLC. EdXponential is offered by BetterEd Solutions. <a href="/privacy" style="color:#fff">Privacy Policy</a> · <a href="/terms" style="color:#fff">Terms of Use</a></p>
+  <p class="wrap" style="margin-top:28px;font-size:14px;color:#B9B6B2">© 2026 BetterEd Solutions LLC. EdXponential is offered by BetterEd Solutions. <a href="/privacy" style="color:#fff">Privacy Policy</a> · <a href="/terms" style="color:#fff">Terms of Service</a></p>
 </footer>
 
 <script>

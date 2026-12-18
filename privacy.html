@@ -4,44 +4,117 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy | EdXponential</title>
-<meta name="description" content="How EdXponential, a platform by BetterEd Solutions, collects, uses and protects information, including student data.">
+<meta name="description" content="How EdXponential collects, uses and protects information.">
 <link rel="canonical" href="https://edxponential.org/privacy">
 <meta name="theme-color" content="#151922">
 <link rel="icon" type="image/svg+xml" href="/brand/favicon-curve-32.svg">
 <style>
-:root{--ink:#151922;--paper:#FAF7F2;--white:#FFFFFF;--orange:#D84D0F;--muted:#5C5A57;--line:#E2E0DC;--strong:#8A8783;--ondark:#B9B6B2}
+:root{--ink:#151922;--paper:#FAF7F2;--white:#FFFFFF;--orange:#D84D0F;--muted:#5C5A57;--line:#E2E0DC;--strong:#8A8783;--ondark:#B9B6B2;--ink2:#1C2029;--ink3:#2E323C;--green:#15803D;--amber:#F5B400}
 *{box-sizing:border-box;border-radius:0}
 html,body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 Arial,Helvetica,sans-serif}
 a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.wrap{max-width:820px;margin:0 auto;padding:0 20px}
-header{background:var(--ink);color:var(--white);padding:18px 0}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1100px}
-header nav a{color:var(--white);text-decoration:none;font-weight:700;font-size:15px;margin-left:20px}
-header nav a:hover{text-decoration:underline}
-main{padding:48px 0 72px}
-h1{font:700 40px/1.15 Arial,Helvetica,sans-serif;margin:0 0 8px;letter-spacing:-.02em}
-h2{font:700 23px/1.25 Arial,Helvetica,sans-serif;margin:40px 0 10px;padding-top:20px;border-top:1px solid var(--line)}
-h3{font:700 18px/1.3 Arial,Helvetica,sans-serif;margin:22px 0 6px}
-.meta{color:var(--muted);font-size:15px;margin:0 0 28px}
-.lede{font-size:19px}
-ul{padding-left:22px} li{margin:6px 0}
-.toc{background:var(--white);border:1px solid var(--line);padding:16px 20px;margin:24px 0}
-.toc ol{margin:6px 0 0;padding-left:22px}
-footer{background:var(--ink);color:var(--ondark);padding:32px 0;font-size:15px}
-footer a{color:var(--white)}
-footer .wrap{max-width:1100px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
-@media(max-width:600px){h1{font-size:32px}header nav a{margin-left:12px}}
-@media print{header,footer{display:none}body{background:#fff}}
+.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;background:var(--white);padding:8px 12px;z-index:99}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.narrow{max-width:820px}
+header.site{background:var(--ink);color:var(--white);position:sticky;top:0;z-index:20}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+header.site :focus-visible,footer.site :focus-visible,.band-ink :focus-visible{outline-color:var(--paper)}
 .logo{display:inline-flex;align-items:center;line-height:0;text-decoration:none}.logo img{display:block;height:34px;width:auto}
+header.site nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;justify-content:flex-end}
+header.site nav a{color:#E2E0DC;text-decoration:none;font-weight:700;font-size:15px;padding:10px 0}
+header.site nav a:hover,header.site nav a[aria-current=page]{color:var(--white);box-shadow:inset 0 -3px 0 var(--orange)}
+header.site nav a.cta{background:var(--paper);color:var(--ink);padding:10px 16px;box-shadow:none}
+header.site nav a.cta:hover{background:var(--white)}
+main{padding:0 0 72px}
+.hero{background:var(--ink);color:var(--white);padding:56px 0 52px}
+.hero h1{font:700 44px/1.1 Arial,Helvetica,sans-serif;margin:0 0 14px;letter-spacing:-.02em;max-width:22ch}
+.hero p{color:#E2E0DC;font-size:19px;max-width:62ch;margin:0}
+.kick{display:flex;align-items:center;gap:12px;font-weight:700;font-size:15px;margin:0 0 14px}
+.kick::before{content:"";width:24px;height:4px;background:var(--orange);flex:none}
+section.block{padding:48px 0;border-bottom:1px solid var(--line)}
+section.block.white{background:var(--white)}
+h2{font:700 30px/1.2 Arial,Helvetica,sans-serif;margin:0 0 12px;letter-spacing:-.01em}
+h3{font:700 19px/1.3 Arial,Helvetica,sans-serif;margin:0 0 6px}
+.lead{font-size:19px;max-width:66ch}
+.muted{color:var(--muted)}
+.small{font-size:15px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{background:var(--white);border:1px solid var(--line);padding:20px}
+.card.accent{box-shadow:inset 0 4px 0 var(--orange)}
+ul.ticks{list-style:none;padding:0;margin:12px 0 0}
+ul.ticks li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid var(--line)}
+ul.ticks li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:12px;background:var(--orange)}
+.honest{background:var(--white);border:1px solid var(--line);box-shadow:inset 4px 0 0 var(--ink);padding:18px 20px;margin:20px 0 0}
+.honest h3{margin-bottom:4px}
+.tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 0;border:0;padding:0}
+.tiers legend{font-weight:700;margin-bottom:10px;padding:0}
+.tier{position:relative;display:block;background:var(--white);border:1px solid var(--line);padding:14px 16px 14px 46px;cursor:pointer}
+.tier input{position:absolute;left:16px;top:17px;width:18px;height:18px;accent-color:var(--ink);margin:0}
+.tier b{display:block;font-size:20px}
+.tier span{display:block;color:var(--muted);font-size:15px}
+.tier:has(input:checked){border-color:var(--ink);box-shadow:inset 0 -4px 0 var(--orange)}
+.tier:focus-within{outline:3px solid var(--ink);outline-offset:2px}
+.other{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.freq{display:flex;gap:10px;flex-wrap:wrap;border:0;padding:0;margin:18px 0 0}
+.freq legend{font-weight:700;margin-bottom:8px;padding:0}
+.freq label{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1px solid var(--line);padding:10px 14px;cursor:pointer;font-weight:700}
+.freq label:has(input:checked){border-color:var(--ink);box-shadow:inset 0 -3px 0 var(--orange)}
+.freq input{accent-color:var(--ink);width:18px;height:18px;margin:0}
+form.f{display:grid;gap:16px;margin-top:8px}
+.row{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.field label{display:block;font-weight:700;margin-bottom:6px}
+.field .hint{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.field input[type=text],.field input[type=email],.field input[type=tel],.field input[type=number],.field select,.field textarea{width:100%;font:inherit;color:var(--ink);background:var(--white);border:1px solid var(--strong);padding:11px 12px;min-height:46px}
+.field textarea{min-height:120px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--ink);outline:3px solid var(--ink);outline-offset:0}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--white);border:1px solid var(--line);padding:12px 14px}
+.check input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--ink);flex:none}
+.req{font-weight:400;color:var(--muted)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button.btn,a.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 16px Arial,Helvetica,sans-serif;min-height:48px;padding:0 22px;border:2px solid var(--ink);background:var(--ink);color:var(--white);text-decoration:none;cursor:pointer;box-shadow:inset 0 -3px 0 var(--orange)}
+button.btn:hover,a.btn:hover{background:#2E323C;border-color:#2E323C}
+button.btn[disabled]{opacity:.6;cursor:progress}
+a.btn.ghost{background:transparent;color:var(--ink);box-shadow:none}
+.status{padding:14px 16px;border:1px solid var(--line);background:var(--white)}
+.status.ok{box-shadow:inset 4px 0 0 var(--green)}
+.status.err{box-shadow:inset 4px 0 0 #B91C1C}
+.status[hidden]{display:none}
+.recaptcha-notice{font-size:14px;color:var(--muted)}
+.badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.badge{background:var(--white);border:1px solid var(--line);padding:16px;display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
+.badge i{display:block;width:28px;height:28px;background:var(--ink);position:relative}
+.badge i::after{content:"";position:absolute;left:9px;top:5px;width:7px;height:13px;border:solid var(--white);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.badge.progress i{background:var(--white);border:2px solid var(--strong)}
+.badge.progress i::after{left:6px;top:11px;width:12px;height:2px;border:0;background:var(--strong);transform:none}
+.badge b{display:block}
+.badge span{display:block;color:var(--muted);font-size:14px}
+.wall{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0 0}
+.wall li{background:var(--white);border:1px solid var(--line);padding:8px 12px;font-weight:700}
+.prose h2{font-size:23px;margin:36px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+.prose h3{margin:20px 0 6px}
+.prose ul{padding-left:22px}.prose li{margin:6px 0}
+.meta{color:var(--muted);font-size:15px;margin:0 0 22px}
+.toc{background:var(--white);border:1px solid var(--line);padding:16px 20px;margin:20px 0}
+.toc ol{margin:6px 0 0;padding-left:22px}
+footer.site{background:var(--ink);color:var(--ondark);padding:36px 0;font-size:15px}
+footer.site a{color:var(--white)}
+footer.site .wrap{display:grid;gap:16px}
+footer.site ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 22px}
+@media(max-width:860px){.g2,.g3,.row,.tiers,.badges{grid-template-columns:1fr}.hero h1{font-size:34px}header.site nav{gap:12px}header.site nav a.hide-sm{display:none}}
+@media(max-width:640px){header.site{position:static}header.site .wrap{flex-wrap:wrap;gap:4px 12px;padding-top:10px;padding-bottom:10px}header.site nav{width:100%;justify-content:flex-start;flex-wrap:nowrap;gap:12px}header.site nav a{font-size:13px;padding:8px 0;white-space:nowrap}header.site nav a.cta{margin-left:auto;padding:8px 10px}}
+@media print{header.site,footer.site{display:none}body{background:#fff}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="logo" href="/" aria-label="EdXponential home"><img src="/brand/edxponential-wordmark-reversed-transparent.svg" alt="" width="171" height="34"></a><nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/">Home</a></nav></div></header>
-<main id="main"><div class="wrap">
-<h1>EdXponential Privacy Policy</h1>
-<p class="meta">Effective December 18, 2026. Applies to edxponential.org and the EdXponential platform at edxponential-platform.vercel.app.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap"><a class="logo" href="/" aria-label="EdXponential home"><img src="/brand/edxponential-wordmark-reversed-transparent.svg" alt="" width="171" height="34"></a>
+<nav aria-label="Main"><a class="hide-sm" href="/">Home</a><a href="/donate">Donate</a><a href="/invest">Invest</a><a href="/partner">Partner With Us</a><a class="cta" href="/book">Book a demo</a></nav></div></header>
+<main id="main">
+<div class="wrap narrow prose" style="padding-top:44px"><h1>EdXponential Privacy Policy</h1>
+<p class="meta">Effective December 18, 2026. Last updated December 18, 2026. Applies to edxponential.org and the EdXponential platform at edxponential-platform.vercel.app.</p>
 <p class="lede">EdXponential is a school leadership platform offered by BetterEd Solutions LLC ("BetterEd Solutions," "we," "us"). This policy explains what information EdXponential collects, how we use it, who we share it with and the choices you have. It covers the public website at edxponential.org and the EdXponential platform that schools, districts and charter networks use, including Eddy, the platform's assistant.</p>
 
 <nav class="toc" aria-label="On this page"><b>On this page</b><ol>
@@ -73,6 +146,8 @@ footer .wrap{max-width:1100px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-
 <h3>On the website</h3>
 <ul>
 <li>Information you choose to give us, such as your name, work email, role and school when you book a demo or write to us.</li>
+<li>What you send through our Donate, Invest and Partner With Us forms: your first and last name, email, the amount and frequency you intend to give, an optional note, whether you want your name on the supporters wall, and for partnerships your role, organization, school, optional phone, partner category, message, newsletter choice and the logo and naming permissions you give.</li>
+<li>When payments are open, Stripe processes your contribution on its own hosted checkout. We receive confirmation, the amount, your name and email, but never your full card number.</li>
 <li>Choices you make in the website's interactive tools, such as the Tab Tax calculator and Build your EdXponential. These run in your browser and are not sent to us unless you paste them into a message or booking.</li>
 <li>Basic technical information that web servers and security services record, such as IP address, browser type, pages requested and the time of the request.</li>
 </ul>
@@ -85,7 +160,7 @@ footer .wrap{max-width:1100px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-
 <li><b>Questions asked of Eddy</b> and Eddy's answers.</li>
 </ul>
 
-<h2 id="student">3. Student data and education records</h2>
+<h2 id="student">3. Student data privacy, FERPA and COPPA</h2>
 <p>Student information in EdXponential belongs to the school customer. We handle it as a school official with a legitimate educational interest under the Family Educational Rights and Privacy Act (FERPA), under the school customer's direct control, and only to provide EdXponential to that school customer.</p>
 <ul>
 <li>We never sell or rent student data, never use it for targeted advertising and never use it to build profiles for any purpose other than the school's own educational use.</li>
@@ -93,11 +168,16 @@ footer .wrap{max-width:1100px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-
 <li>Access is role-based. Teachers see their own students. District and network leaders see totals. Full special education records are limited to the case manager, special education leads and building leaders, and every view is logged.</li>
 <li>Parents, guardians and eligible students who want to see, correct or delete education records should contact their school. We will help the school respond.</li>
 </ul>
+<h3>COPPA alignment</h3>
+<p>Students do not create accounts or sign in to EdXponential, and we do not knowingly collect personal information directly from children under 13. Where a school places information about a child under 13 in the platform, the school provides it for an educational purpose and acts for the parent under the Children's Online Privacy Protection Act, and we use it only to provide the service to that school. We never use it for advertising or for any commercial purpose of our own. If we learn we collected information from a child under 13 outside that arrangement, we delete it.</p>
+<p>These are statements of how we align with FERPA and COPPA. They are not certifications, and no government agency certifies compliance with either law.</p>
 
 <h2 id="use">4. How we use information</h2>
 <ul>
 <li>To provide, secure and support EdXponential, including signing you in and showing each person only what their role allows.</li>
 <li>To answer questions, schedule demos and run pilots that you or your school ask for.</li>
+<li>To record expressions of support and contributions to the BetterEd Foundation, confirm them with you, send updates, and show your name on the supporters wall only if you ask.</li>
+<li>To reply to partnership inquiries and, only if you opt in, send the newsletter. We never publish an organization's name or logo without its permission and a confirming email from us.</li>
 <li>To send service messages, such as sign-in links and, where a school turns them on, the summaries you choose.</li>
 <li>To keep the platform safe, prevent misuse and meet legal obligations.</li>
 <li>To improve EdXponential using information that does not identify students.</li>
@@ -121,6 +201,8 @@ footer .wrap{max-width:1100px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-
 <li>Supabase, for the platform's database and sign-in.</li>
 <li>Google, for optional Google sign-in and, where it is switched on, reCAPTCHA to protect sign-in and setup forms. Use of reCAPTCHA is subject to Google's <a href="https://policies.google.com/privacy">Privacy Policy</a> and <a href="https://policies.google.com/terms">Terms of Service</a>.</li>
 <li>Cloudflare, for securing website traffic.</li>
+<li>Stripe, when payments are open, for processing contributions on its PCI DSS Level 1 hosted checkout.</li>
+<li>An email delivery provider, for sending form submissions to our team.</li>
 <li>Calendly, for booking demos. Information you enter there is also handled under Calendly's privacy policy.</li>
 <li>The AI model provider that Vercel's AI Gateway routes Eddy's requests to.</li>
 </ul>
@@ -129,6 +211,7 @@ footer .wrap{max-width:1100px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-
 <p>We protect EdXponential with role-based access enforced in the database on every record, encryption in transit, invitation-only sign-in, logging of sensitive views, and monitoring of our security controls. No system is perfect. If we learn of a security incident that affects personal information, we will notify the affected school customers and others as the law requires. Report security concerns to <a href="mailto:security@betteredsolutions.org">security@betteredsolutions.org</a>.</p>
 
 <h2 id="retention">9. Retention, export and deletion</h2>
+<p>We keep contribution records as long as the law and the BetterEd Foundation's record keeping require, and partnership inquiries as long as needed to respond and follow up. You can ask us to take your name off the supporters wall at any time. See also our <a href="/cookies">Cookie Policy</a>.</p>
 <p>We keep school records for as long as the school customer uses EdXponential and as its agreement with us requires. A school customer can export its data or ask us to delete it. When an agreement ends, we delete or return school records as that agreement provides, except where the law requires us to keep something. Website enquiries are kept as long as needed to respond and follow up.</p>
 
 <h2 id="choices">10. Your choices and rights</h2>
@@ -147,6 +230,10 @@ footer .wrap{max-width:1100px;display:flex;flex-wrap:wrap;gap:12px 28px;justify-
 <h2 id="contact">13. Contact us</h2>
 <p>BetterEd Solutions LLC, EdXponential<br>1455 Pennsylvania Avenue NW, Suite 400<br>Washington, DC 20004<br>Privacy and security questions: <a href="mailto:security@betteredsolutions.org">security@betteredsolutions.org</a></p>
 </div></main>
-<footer><div class="wrap"><span>&copy; 2026 BetterEd Solutions LLC. EdXponential is offered by BetterEd Solutions.</span><span><a href="/privacy">Privacy Policy</a> &nbsp; <a href="/terms">Terms of Use</a> &nbsp; <a href="/">edxponential.org</a></span></div></footer>
+<footer class="site"><div class="wrap">
+<ul aria-label="Policies"><li><a href="/privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li><li><a href="/contributions">Contribution and Refund Policy</a></li><li><a href="/cookies">Cookie Policy</a></li><li><a href="/accessibility">Accessibility Statement</a></li><li><a href="/security">Security and Trust</a></li><li><a href="/acceptable-use">Acceptable Use</a></li></ul>
+<p>&copy; 2026 BetterEd Solutions LLC. EdXponential is offered by BetterEd Solutions. Contributions on this site go to the BetterEd Foundation.</p>
+</div></footer>
+
 </body>
 </html>

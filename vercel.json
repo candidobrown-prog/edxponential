@@ -28,11 +28,6 @@
       "permanent": true
     },
     {
-      "source": "/terms-of-use",
-      "destination": "/terms",
-      "permanent": true
-    },
-    {
       "source": "/login",
       "destination": "https://edxponential-platform.vercel.app/login",
       "permanent": false
@@ -59,11 +54,6 @@
     },
     {
       "source": "/enterprise",
-      "destination": "/#pilot",
-      "permanent": false
-    },
-    {
-      "source": "/invest",
       "destination": "/#pilot",
       "permanent": false
     },
@@ -104,13 +94,43 @@
     },
     {
       "source": "/refunds",
-      "destination": "/#trust",
-      "permanent": false
+      "destination": "/contributions",
+      "permanent": true
     },
     {
       "source": "/support",
       "destination": "/#trust",
       "permanent": false
+    },
+    {
+      "source": "/terms-of-use",
+      "destination": "/acceptable-use",
+      "permanent": false
+    },
+    {
+      "source": "/donations",
+      "destination": "/donate",
+      "permanent": true
+    },
+    {
+      "source": "/partners",
+      "destination": "/partner",
+      "permanent": true
+    },
+    {
+      "source": "/partner-with-us",
+      "destination": "/partner",
+      "permanent": true
+    },
+    {
+      "source": "/trust",
+      "destination": "/security",
+      "permanent": true
+    },
+    {
+      "source": "/cookie-policy",
+      "destination": "/cookies",
+      "permanent": true
     }
   ],
   "headers": [
